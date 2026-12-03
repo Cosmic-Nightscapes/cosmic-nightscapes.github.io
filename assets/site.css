@@ -53,6 +53,10 @@ nav a.nav-dl{color:var(--ink);border:1px solid rgba(255,122,89,.55);border-radiu
 nav a.nav-dl:hover{background:rgba(255,122,89,.12);border-color:var(--coral)}
 nav a.nav-dl[aria-current=page]{background:rgba(255,122,89,.14)}
 nav a.opt[aria-current=page]{color:var(--ink)}
+nav a.nav-hiw{color:var(--ink);border:1px solid rgba(160,170,220,.32);border-radius:999px;padding:7px 16px;transition:background .15s,border-color .15s}
+nav a.nav-hiw:hover{background:rgba(160,170,220,.1);border-color:rgba(160,170,220,.6)}
+nav a.nav-hiw[aria-current=page]{background:rgba(160,170,220,.12)}
+nav a.nav-hiw+a.nav-dl{margin-left:calc(10px - clamp(12px,2.4vw,28px))}
 .more{margin-top:26px}
 .more a{color:var(--coral);text-decoration:none;font-weight:500}
 .more a:hover{text-decoration:underline}
