@@ -706,20 +706,37 @@
   const btn = document.createElement('button');
   btn.type = 'button'; btn.className = 'secs-btn'; btn.setAttribute('aria-haspopup', 'dialog');
   btn.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span>Sections</span>';
-  const dlg = document.createElement('dialog');
-  dlg.className = 'secs'; dlg.setAttribute('aria-label', 'Sections');
+  // a plain panel rather than <dialog>, so it also opens inside framed previews that block modal dialogs
+  const dlg = document.createElement('div'), shade = document.createElement('div');
+  dlg.className = 'secs'; dlg.id = 'secs'; dlg.hidden = true; dlg.tabIndex = -1;
+  dlg.setAttribute('role', 'dialog'); dlg.setAttribute('aria-modal', 'true'); dlg.setAttribute('aria-label', 'Sections');
+  shade.className = 'secs-shade'; shade.hidden = true;
+  btn.setAttribute('aria-controls', 'secs'); btn.setAttribute('aria-expanded', 'false');
   dlg.innerHTML = '<div class="secs-top"><p class="toc-t">Sections</p><button type="button" class="secs-x" aria-label="Close">&times;</button></div><div class="secs-list"><ol><li><a href="#top"><i>&uarr;</i>Top of page</a></li></ol>' +
     [...toc.children].filter(n => !n.classList.contains('toc-head')).map(n => n.outerHTML).join('') + '</div>';
-  document.body.append(btn, dlg);
+  document.body.append(btn, shade, dlg);
   const mtoc = byId('mtoc');
   mtoc.querySelector('.mtoc-list').innerHTML = [...toc.children].filter(n => !n.classList.contains('toc-head')).map(n => n.outerHTML).join('');
-  const closeJump = () => { if (dlg.open) dlg.close(); mtoc.open = false; };
-  btn.addEventListener('click', () => {
-    if (typeof dlg.showModal !== 'function') { go('idea', true); return; }
-    dlg.showModal();
-    const on = dlg.querySelector('a.on'); if (on) on.scrollIntoView({ block: 'center' });
-  });
-  dlg.addEventListener('click', e => { if (e.target === dlg || e.target.closest('.secs-x')) closeJump(); });
+  const sheetOpen = () => !dlg.hidden;
+  function openSheet() {
+    dlg.hidden = shade.hidden = false; btn.setAttribute('aria-expanded', 'true');
+    document.documentElement.classList.add('secs-on');
+    const on = dlg.querySelector('a.on');
+    if (on) on.scrollIntoView({ block: 'center' });
+    (on || dlg.querySelector('.secs-x')).focus({ preventScroll: true });
+  }
+  function closeSheet() {
+    if (!sheetOpen()) return;
+    const had = dlg.contains(document.activeElement);
+    dlg.hidden = shade.hidden = true; btn.setAttribute('aria-expanded', 'false');
+    document.documentElement.classList.remove('secs-on');
+    if (had) btn.focus({ preventScroll: true });
+  }
+  const closeJump = () => { closeSheet(); mtoc.open = false; };
+  btn.addEventListener('click', () => sheetOpen() ? closeSheet() : openSheet());
+  shade.addEventListener('click', closeSheet);
+  dlg.addEventListener('click', e => { if (e.target.closest('.secs-x')) closeSheet(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && sheetOpen()) closeSheet(); });
   // the floating button shows whenever the Sections menu near the top is out of view
   if ('IntersectionObserver' in window) new IntersectionObserver(es => btn.classList.toggle('show', !es[0].isIntersecting)).observe(byId('mtoc'));
 
