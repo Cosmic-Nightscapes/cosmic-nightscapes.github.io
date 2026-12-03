@@ -87,7 +87,10 @@
   </nav>
 
   <div class="hiw-body">
-    <div class="hiw-tools"><p>Tap a section to open it.</p><button type="button" class="acc-all" data-all aria-pressed="false">Open all</button></div>
+    <div class="hiw-tools">
+      <details class="mtoc" id="mtoc"><summary><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span>Sections menu</span><svg class="mtoc-i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="mtoc-list"></div></details>
+      <div class="hiw-tools-row"><p>Or tap any section below to open it.</p><button type="button" class="acc-all" data-all aria-pressed="false">Open all</button></div>
+    </div>
 
 <div class="grp">
   <p class="grp-h">Start here</p>
@@ -708,15 +711,17 @@
   dlg.innerHTML = '<div class="secs-top"><p class="toc-t">Sections</p><button type="button" class="secs-x" aria-label="Close">&times;</button></div><div class="secs-list"><ol><li><a href="#top"><i>&uarr;</i>Top of page</a></li></ol>' +
     [...toc.children].filter(n => !n.classList.contains('toc-head')).map(n => n.outerHTML).join('') + '</div>';
   document.body.append(btn, dlg);
-  const closeJump = () => { if (dlg.open) dlg.close(); };
+  const mtoc = byId('mtoc');
+  mtoc.querySelector('.mtoc-list').innerHTML = [...toc.children].filter(n => !n.classList.contains('toc-head')).map(n => n.outerHTML).join('');
+  const closeJump = () => { if (dlg.open) dlg.close(); mtoc.open = false; };
   btn.addEventListener('click', () => {
     if (typeof dlg.showModal !== 'function') { go('idea', true); return; }
     dlg.showModal();
     const on = dlg.querySelector('a.on'); if (on) on.scrollIntoView({ block: 'center' });
   });
   dlg.addEventListener('click', e => { if (e.target === dlg || e.target.closest('.secs-x')) closeJump(); });
-  const hero = document.querySelector('.hiw-top');
-  if ('IntersectionObserver' in window && hero) new IntersectionObserver(es => btn.classList.toggle('show', !es[0].isIntersecting)).observe(hero);
+  // the floating button shows whenever the Sections menu near the top is out of view
+  if ('IntersectionObserver' in window) new IntersectionObserver(es => btn.classList.toggle('show', !es[0].isIntersecting)).observe(byId('mtoc'));
 
   // Open all / Close all
   const allBtns = [...document.querySelectorAll('[data-all]')];
@@ -780,7 +785,7 @@
   }));
 
   // Mark the section you're reading, in both menus
-  const links = [...document.querySelectorAll('.toc a, .secs a')];
+  const links = [...document.querySelectorAll('.toc a, .secs a, .mtoc a')];
   const ids = [...new Set(links.map(a => a.getAttribute('href').slice(1)))].filter(id => id !== 'top');
   if ('IntersectionObserver' in window) {
     const seen = new Map();
