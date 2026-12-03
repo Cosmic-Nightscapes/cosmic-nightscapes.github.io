@@ -40,7 +40,7 @@
   <div class="wrap">
     <p class="eyebrow">How it works</p>
     <h1>How Stack Timelapse works</h1>
-    <p class="lede">Stack Timelapse doesn't edit your picture. It replays how you made it: every sub landing on the stack, each step of your edit, and the finished image, with the sky named and your numbers on a card. This page covers what it needs, what it does and in what order, and every setting along the way.</p>
+    <p class="lede">Stack Timelapse doesn't edit your picture. It replays how you made it: every sub landing on the stack, each step of your edit, and the finished image, with the sky named and your numbers on a card. This page covers what it needs, what it does and in what order, and every setting along the way. Open any section below for the details.</p>
     <div class="facts">
       <div><b>5 steps</b><span>Basic mode walks you through them</span></div>
       <div><b>~1 min</b><span>to analyse 833 subs</span></div>
@@ -52,33 +52,48 @@
 </section>
 
 <div class="wrap hiw">
-  <details class="toc" id="toc" open>
-    <summary>On this page</summary>
+  <nav class="toc" id="toc" aria-label="On this page">
+    <div class="toc-head"><p class="toc-t">On this page</p><button type="button" class="acc-all" data-all aria-pressed="false">Open all</button></div>
+    <p class="toc-g">Start here</p>
     <ol>
       <li><a href="#idea"><i>01</i>The idea</a></li>
       <li><a href="#need"><i>02</i>What you bring</a></li>
       <li><a href="#modes"><i>03</i>Basic or Advanced</a></li>
       <li><a href="#steps"><i>04</i>The five steps</a></li>
+    </ol>
+    <p class="toc-g">Under the hood</p>
+    <ol>
       <li><a href="#analyse"><i>05</i>Inside Analyse</a></li>
       <li><a href="#video"><i>06</i>Inside Make video</a></li>
       <li><a href="#edit-steps"><i>07</i>Your edit, replayed</a></li>
       <li><a href="#update"><i>08</i>Change it afterwards</a></li>
-      <li><a href="#plate-solve"><i>09</i>Plate solve and labels</a></li>
+    </ol>
+    <p class="toc-g">The extras</p>
+    <ol>
+      <li><a href="#plate-solve"><i>09</i>Plate solve and sky labels</a></li>
       <li><a href="#star-card"><i>10</i>The star card</a></li>
       <li><a href="#atlas"><i>11</i>The Atlas</a></li>
-      <li><a href="#projects"><i>12</i>Projects and privacy</a></li>
+    </ol>
+    <p class="toc-g">Reference</p>
+    <ol>
+      <li><a href="#projects"><i>12</i>Projects, settings and privacy</a></li>
       <li><a href="#features"><i>13</i>Every feature</a></li>
       <li><a href="#faq"><i>14</i>Questions</a></li>
-      <li><a href="#nightwindow"><i>15</i>NightWindow</a></li>
     </ol>
-  </details>
+    <p class="toc-g">Also</p>
+    <ol>
+      <li><a href="#nightwindow"><i>15</i>How NightWindow works</a></li>
+    </ol>
+  </nav>
 
   <div class="hiw-body">
+    <div class="hiw-tools"><p>Tap a section to open it.</p><button type="button" class="acc-all" data-all aria-pressed="false">Open all</button></div>
 
-<!-- 01 -->
-<section class="hsec" id="idea">
-  <p class="num">01</p>
-  <h2>One video of the whole journey</h2>
+<div class="grp">
+  <p class="grp-h">Start here</p>
+<details class="acc" id="idea">
+  <summary><span class="acc-n">01</span><span class="acc-h"><h2>The idea</h2><span class="acc-s">What goes in, what Stack Timelapse does with it, and what you get out.</span></span><span class="acc-i" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+  <div class="acc-b hsec">
   <div class="prose">
     <p>A finished astrophoto hides the hours behind it: hundreds of noisy subs, a stack, and a chain of edits. Stack Timelapse puts all of it on screen. It takes the subs you shot, the stack you made, the steps your editing software saved and your final picture, and builds a video that starts on the first noisy sub and ends on your finished image.</p>
   </div>
@@ -111,12 +126,12 @@
     </div>
   </div>
   <p class="note">It never changes your stack or your final image. What people see at the end of the video is your own finished picture.</p>
-</section>
-
-<!-- 02 -->
-<section class="hsec" id="need">
-  <p class="num">02</p>
-  <h2>What you bring</h2>
+  <p class="acc-end"><button type="button" class="acc-close">Close The idea</button></p>
+  </div>
+</details>
+<details class="acc" id="need">
+  <summary><span class="acc-n">02</span><span class="acc-h"><h2>What you bring</h2><span class="acc-s">Subs, stack, final image, edit steps, darks and a second stack, plus a typical folder.</span></span><span class="acc-i" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+  <div class="acc-b hsec">
   <p class="lede">Only the raw subs are a must. Everything else makes the video richer, and the app finds most of it by itself.</p>
   <div class="grid2">
     <div class="box"><h3>Raw subs <span class="tag need">Needed</span></h3><p>The single exposures as FITS files (<code>.fit</code>, <code>.fits</code>, <code>.fts</code>, and Siril's compressed <code>.fz</code>). Colour or mono, in one folder or many: one per night or per mosaic panel is fine. DWARF's <code>failed_</code> subs are skipped, and the small <code>._</code> files a Mac leaves on memory cards are ignored.</p></div>
@@ -135,12 +150,12 @@
 </span>├── AW steps kept/<span>                    your edit steps, kept by Stack Timelapse
 </span>└── final.jpg<span>                         your finished picture</span></pre>
   <p class="note">A typical target folder. <b style="color:var(--muted)">Fill from target folder</b> finds each of these by itself; you only check what it picked.</p>
-</section>
-
-<!-- 03 -->
-<section class="hsec" id="modes">
-  <p class="num">03</p>
-  <h2>Basic or Advanced</h2>
+  <p class="acc-end"><button type="button" class="acc-close">Close What you bring</button></p>
+  </div>
+</details>
+<details class="acc" id="modes">
+  <summary><span class="acc-n">03</span><span class="acc-h"><h2>Basic or Advanced</h2><span class="acc-s">The two ways to use the app, and the start screen.</span></span><span class="acc-i" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+  <div class="acc-b hsec">
   <p class="lede">A switch in the top bar sets how much you see. New installs start in Basic, and the app remembers your choice.</p>
   <div class="grid2">
     <div class="box">
@@ -163,12 +178,12 @@
     </div>
     <figure class="shot"><img src="/assets/start-screen.jpg" alt="Stack Timelapse start screen with Make a video, Plate solve, Star card and Atlas tiles" width="1280" height="800" loading="lazy"><figcaption>The start screen.</figcaption></figure>
   </div>
-</section>
-
-<!-- 04 -->
-<section class="hsec" id="steps">
-  <p class="num">04</p>
-  <h2>The workflow, step by step</h2>
+  <p class="acc-end"><button type="button" class="acc-close">Close Basic or Advanced</button></p>
+  </div>
+</details>
+<details class="acc" id="steps">
+  <summary><span class="acc-n">04</span><span class="acc-h"><h2>The five steps</h2><span class="acc-s">Inputs, plate solve, analyse, star card and make video, in order.</span></span><span class="acc-i" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+  <div class="acc-b hsec">
   <p class="lede">The same five steps for every target. Steps 2 and 4 are optional extras, and their place in the order matters.</p>
   <ol class="flow">
     <li>
@@ -210,12 +225,16 @@
     </li>
   </ol>
   <figure class="shot"><img src="/assets/hiw/app-inputs.jpg" alt="Basic mode, step 1 of 5: the Inputs page with the files it found and the Extras in your video switches" width="1440" height="900" loading="lazy"><figcaption>Basic, step 1 of 5: Inputs, with the extras switched on.</figcaption></figure>
-</section>
+  <p class="acc-end"><button type="button" class="acc-close">Close The five steps</button></p>
+  </div>
+</details>
+</div>
 
-<!-- 05 -->
-<section class="hsec" id="analyse">
-  <p class="num">05</p>
-  <h2>Inside Analyse: what happens to every sub</h2>
+<div class="grp">
+  <p class="grp-h">Under the hood</p>
+<details class="acc" id="analyse">
+  <summary><span class="acc-n">05</span><span class="acc-h"><h2>Inside Analyse</h2><span class="acc-s">The nine things that happen to every sub, and the second pass.</span></span><span class="acc-i" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+  <div class="acc-b hsec">
   <p class="lede">Analyse is the first of two passes over your subs. It works out where each sub belongs and how bright it should be, and records the whole build-up so you can scrub through it. In order:</p>
   <ol class="pipe">
     <li><span class="k">01</span><div><h3>Find the subs</h3><p>Every FITS file in your sub folders is read for its date and time, exposure, sensor temperature, gain, Bayer pattern and mosaic panel. Stacks, calibration masters, step files and folders named dark, flat, bias or cache are never mistaken for subs.</p></div></li>
@@ -240,12 +259,12 @@
     <h3>The second pass, in Make video</h3>
     <p>Make video stacks the subs again, this time with <b>outlier rejection</b>: a pixel more than 3 sigma from the first pass's average is left out (Look &gt; Outlier rejection), so satellites, aircraft and hot pixels don't flash into the build-up. Then one gentle, linked stretch, measured inside your final framing with a dark neutral background, colours every frame, so the stack looks the same from the first sub to the last.</p>
   </div>
-</section>
-
-<!-- 06 -->
-<section class="hsec" id="video">
-  <p class="num">06</p>
-  <h2>Inside Make video: scene by scene</h2>
+  <p class="acc-end"><button type="button" class="acc-close">Close Inside Analyse</button></p>
+  </div>
+</details>
+<details class="acc" id="video">
+  <summary><span class="acc-n">06</span><span class="acc-h"><h2>Inside Make video</h2><span class="acc-s">Every scene of the video, how long each lasts, and the formats.</span></span><span class="acc-i" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+  <div class="acc-b hsec">
   <p class="lede">The story video runs about 25 seconds before any extras. Every length below is a setting on the Video page, and most can be changed after the video is made.</p>
   <div class="tl">
     <div class="tl-bar" role="img" aria-label="Default story video timeline: hold first sub 0.6 s, stacking 8 s, hold full stack 1 s, crop 2.4 s, seven edit steps 10.2 s, title card 3 s">
@@ -272,7 +291,15 @@
     </ul>
   </div>
 
-  <div class="scene">
+  <div class="scenes">
+  <div class="tabs" role="tablist" aria-label="Scenes of the video">
+    <button type="button" role="tab" id="tab-intro" aria-controls="sc-intro" aria-selected="true">Atlas intro</button>
+    <button type="button" role="tab" id="tab-stacking" aria-controls="sc-stacking" aria-selected="false" tabindex="-1">Act 1 · Stacking</button>
+    <button type="button" role="tab" id="tab-crop" aria-controls="sc-crop" aria-selected="false" tabindex="-1">Act 2 · Crop</button>
+    <button type="button" role="tab" id="tab-steps" aria-controls="sc-steps" aria-selected="false" tabindex="-1">Act 3 · Edit steps</button>
+    <button type="button" role="tab" id="tab-finish" aria-controls="sc-finish" aria-selected="false" tabindex="-1">Act 4 · Finish</button>
+  </div>
+  <div class="scene" role="tabpanel" id="sc-intro" aria-labelledby="tab-intro">
     <div class="txt">
       <p class="t">Optional · Atlas intro</p>
       <h3>The search</h3>
@@ -283,9 +310,9 @@
       <figure><img src="/assets/hiw/scene-found.jpg" alt="Atlas intro: target found, California Nebula" width="720" height="405" loading="lazy"><figcaption>Target found</figcaption></figure>
       <figure><img src="/assets/hiw/scene-zoom.jpg" alt="Atlas intro: zooming onto the picture's outline" width="720" height="405" loading="lazy"><figcaption>Zoom to your frame</figcaption></figure>
     </div>
+    <p class="scene-next"><button type="button" class="tab-next" data-to="stacking">Next: Act 1 · Stacking <span aria-hidden="true">&rarr;</span></button></p>
   </div>
-
-  <div class="scene">
+  <div class="scene" role="tabpanel" id="sc-stacking" aria-labelledby="tab-stacking" hidden="until-found">
     <div class="txt">
       <p class="t">Act 1 · Stacking</p>
       <h3>The stack builds up</h3>
@@ -301,18 +328,18 @@
       <figure><img src="/assets/hiw/scene-stacking.jpg" alt="The stack part way through" width="720" height="405" loading="lazy"><figcaption>Sub 50 of 170</figcaption></figure>
       <figure><img src="/assets/hiw/scene-stacked.jpg" alt="The full stack" width="720" height="405" loading="lazy"><figcaption>All 170</figcaption></figure>
     </div>
+    <p class="scene-next"><button type="button" class="tab-next" data-to="crop">Next: Act 2 · Crop <span aria-hidden="true">&rarr;</span></button></p>
   </div>
-
-  <div class="scene">
+  <div class="scene" role="tabpanel" id="sc-crop" aria-labelledby="tab-crop" hidden="until-found">
     <div class="txt">
       <p class="t">Act 2 · Crop</p>
       <h3>Into your framing</h3>
       <p>Your final framing is outlined on the stack, then the camera moves into it. You set that framing on the Video page: drag the white frame on your final image (or click where it should go), use the mouse wheel to zoom, and double-click to centre it. The edit steps and the title card use the same framing.</p>
     </div>
     <figure class="shot"><img src="/assets/hiw/app-video.jpg" alt="The Video page: style, stacking scene, format and the crop frame on the final image" width="1440" height="900" loading="lazy"><figcaption>The Video page: style, format and the crop.</figcaption></figure>
+    <p class="scene-next"><button type="button" class="tab-next" data-to="steps">Next: Act 3 · Edit steps <span aria-hidden="true">&rarr;</span></button></p>
   </div>
-
-  <div class="scene">
+  <div class="scene" role="tabpanel" id="sc-steps" aria-labelledby="tab-steps" hidden="until-found">
     <div class="txt">
       <p class="t">Act 3 · Edit steps</p>
       <h3>Your edit, step by step</h3>
@@ -326,9 +353,9 @@
       <figure><img src="/assets/hiw/scene-starsback.jpg" alt="Edit step: stars back" width="720" height="405" loading="lazy"><figcaption>Stars back</figcaption></figure>
       <figure><img src="/assets/hiw/scene-final.jpg" alt="The final edit" width="720" height="405" loading="lazy"><figcaption>Final edit</figcaption></figure>
     </div>
+    <p class="scene-next"><button type="button" class="tab-next" data-to="finish">Next: Act 4 · Finish <span aria-hidden="true">&rarr;</span></button></p>
   </div>
-
-  <div class="scene">
+  <div class="scene" role="tabpanel" id="sc-finish" aria-labelledby="tab-finish" hidden="until-found">
     <div class="txt">
       <p class="t">Act 4 · Title card, labels and card</p>
       <h3>Your finished picture</h3>
@@ -339,6 +366,7 @@
       <figure><img src="/assets/hiw/scene-labels.jpg" alt="Sky labels over the final image: dark nebulae and stars named" width="720" height="405" loading="lazy"><figcaption>Sky labels</figcaption></figure>
       <figure><img src="/assets/star-card.jpg" alt="A star card for the California Nebula" width="720" height="900" loading="lazy" style="aspect-ratio:16/9;object-fit:cover;object-position:50% 20%"><figcaption>Star card</figcaption></figure>
     </div>
+  </div>
   </div>
 
   <div class="grid2" style="margin-top:8px">
@@ -357,12 +385,12 @@
     </div>
   </div>
   <p class="note">Frames above are from the California Nebula video on the <a href="/">home page</a>.</p>
-</section>
-
-<!-- 07 -->
-<section class="hsec" id="edit-steps">
-  <p class="num">07</p>
-  <h2>Your edit, replayed</h2>
+  <p class="acc-end"><button type="button" class="acc-close">Close Inside Make video</button></p>
+  </div>
+</details>
+<details class="acc" id="edit-steps">
+  <summary><span class="acc-n">07</span><span class="acc-h"><h2>Your edit, replayed</h2><span class="acc-s">How AstroWizard and Siril steps are kept, named and shown.</span></span><span class="acc-i" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+  <div class="acc-b hsec">
   <p class="lede">The edit replay comes from snapshots your editing software saved after each step. Stack Timelapse makes sure they're still there when you want them.</p>
   <div class="grid2">
     <div class="box">
@@ -399,12 +427,12 @@
     <div class="box"><h3>Left out by themselves</h3><ul><li>Star-only layers</li><li>Flips and rotations (the stack is turned to match your final instead)</li><li>The crop, which has its own scene</li><li>Edits you tried but that aren't in your final, like a palette you undid</li></ul></div>
     <div class="box"><h3>Yours to change</h3><ul><li>Small tweaks are merged so no more than <b>Edit steps shown</b> appear (7 to start)</li><li>Tick or untick any step on the Steps page</li><li>Right-click a step &gt; <b>Rename…</b> for your own name and the line under it</li><li>Your final can be a different size from the steps; they're lined up by their stars</li></ul></div>
   </div>
-</section>
-
-<!-- 08 -->
-<section class="hsec" id="update">
-  <p class="num">08</p>
-  <h2>Change it without starting over</h2>
+  <p class="acc-end"><button type="button" class="acc-close">Close Your edit, replayed</button></p>
+  </div>
+</details>
+<details class="acc" id="update">
+  <summary><span class="acc-n">08</span><span class="acc-h"><h2>Change it afterwards</h2><span class="acc-s">What Update last video changes in seconds, and what needs a new render.</span></span><span class="acc-i" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+  <div class="acc-b hsec">
   <p class="lede"><b>Update last video</b> redraws a finished video in about 10 to 30 seconds, with no analysing and no full render. Each render keeps a copy without text, plus the text of every frame, and the update draws on top of it.</p>
   <div class="split">
     <div class="grid2" style="grid-template-columns:minmax(0,1fr)">
@@ -426,12 +454,16 @@
     </div>
     <figure class="shot"><img src="/assets/hiw/app-update.jpg" alt="Text position and size: a frame of the last video with its text block, and the star card in the preview" width="1440" height="900" loading="lazy"><figcaption>Text position and size, on a frame of your last video.</figcaption></figure>
   </div>
-</section>
+  <p class="acc-end"><button type="button" class="acc-close">Close Change it afterwards</button></p>
+  </div>
+</details>
+</div>
 
-<!-- 09 -->
-<section class="hsec" id="plate-solve">
-  <p class="num">09</p>
-  <h2>Plate solve and sky labels</h2>
+<div class="grp">
+  <p class="grp-h">The extras</p>
+<details class="acc" id="plate-solve">
+  <summary><span class="acc-n">09</span><span class="acc-h"><h2>Plate solve and sky labels</h2><span class="acc-s">How the app works out where your picture is and names what is in it.</span></span><span class="acc-i" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+  <div class="acc-b hsec">
   <p class="lede">The plate solve works out exactly which piece of sky your picture shows, then names what's in it.</p>
   <ol class="pipe">
     <li><span class="k">01</span><div><h3>Where to look</h3><p>The pointing saved in the FITS header (RA, Dec, focal length and pixel size), or a name or coordinates typed in <b>Search near</b>: <code>M 78</code>, <code>NGC 2264</code>, <code>Crescent Nebula</code> or <code>06 41 00 +09 53 00</code>. Names come from the app's own list of 21,000 objects, so they work offline, with suggestions as you type.</p></div></li>
@@ -445,12 +477,12 @@
     <div class="box"><h3>Or put it in the video</h3><p>Show the labels during the full stack, the crop, an edit step or the title card, for as long as you like. The picture holds while they fade in, stay and fade out.</p></div>
   </div>
   <p class="note"><b style="color:var(--muted)">Any picture:</b> Start &gt; Plate solve labels any JPEG, PNG, TIFF or FITS image, with no project, subs or analysing needed.</p>
-</section>
-
-<!-- 10 -->
-<section class="hsec" id="star-card">
-  <p class="num">10</p>
-  <h2>The star card</h2>
+  <p class="acc-end"><button type="button" class="acc-close">Close Plate solve and sky labels</button></p>
+  </div>
+</details>
+<details class="acc" id="star-card">
+  <summary><span class="acc-n">10</span><span class="acc-h"><h2>The star card</h2><span class="acc-s">What fills in by itself, the layouts and tiles, sizes and backgrounds.</span></span><span class="acc-i" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+  <div class="acc-b hsec">
   <p class="lede">A card of your session for sharing: your picture behind glass tiles with the title, integration, nights, exposure, scale, field, equipment, process and Bortle class.</p>
   <div class="split">
     <div class="grid2" style="grid-template-columns:minmax(0,1fr)">
@@ -474,12 +506,12 @@
     <div class="box"><h3>Background</h3><p>Your final image, the stack, any picture or plain, with blur and darkness sliders and your own fonts.</p></div>
     <div class="box"><h3>Out</h3><p>Save as PNG, JPEG, TIFF or WebP, or show it in the video. Start &gt; Star card makes one for any picture, or from a stacked FITS.</p></div>
   </div>
-</section>
-
-<!-- 11 -->
-<section class="hsec" id="atlas">
-  <p class="num">11</p>
-  <h2>The Atlas and the atlas intro</h2>
+  <p class="acc-end"><button type="button" class="acc-close">Close The star card</button></p>
+  </div>
+</details>
+<details class="acc" id="atlas">
+  <summary><span class="acc-n">11</span><span class="acc-h"><h2>The Atlas</h2><span class="acc-s">Survey photos, search, the target panel, framing and the atlas intro.</span></span><span class="acc-i" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+  <div class="acc-b hsec">
   <p class="lede">A planetarium for planning, built in, and the source of the sky search that can open your video.</p>
   <figure class="shot"><img src="/assets/hiw/atlas-frame.jpg" alt="The Atlas: a 2 by 2 mosaic frame over the Heart and Soul nebulae on real survey photos" width="1260" height="900" loading="lazy"><figcaption>Framing a 2 × 2 mosaic of the Heart and Soul nebulae.</figcaption></figure>
   <div class="grid3">
@@ -500,12 +532,16 @@
       <li><b>Private by default:</b> your latitude and longitude never appear unless you switch on Show my coordinates, and the date and time can be hidden too.</li>
     </ul>
   </div>
-</section>
+  <p class="acc-end"><button type="button" class="acc-close">Close The Atlas</button></p>
+  </div>
+</details>
+</div>
 
-<!-- 12 -->
-<section class="hsec" id="projects">
-  <p class="num">12</p>
-  <h2>Projects, settings and privacy</h2>
+<div class="grp">
+  <p class="grp-h">Reference</p>
+<details class="acc" id="projects">
+  <summary><span class="acc-n">12</span><span class="acc-h"><h2>Projects, settings and privacy</h2><span class="acc-s">What is saved, what you set once, how updates work, and what stays on your PC.</span></span><span class="acc-i" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+  <div class="acc-b hsec">
   <div class="grid2">
     <div class="box"><h3>Projects</h3><p>Every target is a project, saved by itself after Analyse and after every video: the analysed stack, all your settings and the copy Update last video works on. <b>Open…</b> lists them with a picture, subs, hours and date, and reopens one in about a second. <b>Save as…</b> keeps a second version, say to try another look. Each takes about 115 MB, plus the last render. Make video reads the raw subs again, so leave them where they were; the replay and Update last video work without them.</p></div>
     <div class="box"><h3>Settings</h3><ul>
@@ -517,12 +553,12 @@
     <div class="box"><h3>Updates</h3><p>The app checks for a new version when it starts and every 6 hours. A slim bar shows it with What's new. On Windows, <b>Update now</b> downloads it, checks it and restarts into it, saving your project first. On a Mac, Download opens the page to get it.</p></div>
     <div class="box"><h3>Privacy</h3><p>No account and nothing of yours is uploaded. The plate solve sends only a sky position. Your coordinates are never shown, in the app or in a video, unless you switch them on. Typing a town in Sky &amp; place looks it up with OpenStreetMap.</p></div>
   </div>
-</section>
-
-<!-- 13 -->
-<section class="hsec" id="features">
-  <p class="num">13</p>
-  <h2>Every feature</h2>
+  <p class="acc-end"><button type="button" class="acc-close">Close Projects, settings and privacy</button></p>
+  </div>
+</details>
+<details class="acc" id="features">
+  <summary><span class="acc-n">13</span><span class="acc-h"><h2>Every feature</h2><span class="acc-s">The full list, by area.</span></span><span class="acc-i" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+  <div class="acc-b hsec">
   <div class="featcols">
     <section><h3>Inputs and stacking</h3><ul>
       <li>Fill from target folder, or drop a folder on the window</li>
@@ -589,22 +625,25 @@
       <li>Windows 10 and 11, macOS 14 and newer</li>
     </ul></section>
   </div>
-</section>
-
-<!-- 14 -->
-<section class="hsec" id="faq">
-  <p class="num">14</p>
-  <h2>Questions</h2>
-  <div class="faq">
-    <details><summary>Does it stack or edit my final picture?</summary><p>No. It replays your work. Its own stack is only for the build-up, and the video ends on your own final image, untouched.</p></details>
-    <details><summary>Do I need Stacking Wizard and AstroWizard?</summary><p>They're what it was built around, but no. A Siril working folder works for the stacking and Siril's step recorder for the edit. With no stack at all, a single panel is lined up on one of its own subs, and with no edit steps the video goes straight from the stack to your final image.</p></details>
-    <details><summary>Which telescopes does it work with?</summary><p>Anything that saves FITS subs. DWARF and Seestar have their own star card layouts, and their files say where they pointed, which the plate solve uses. For other gear, type the target's name in Search near.</p></details>
-    <details><summary>Mosaics, mono and two filters?</summary><p>Mosaic panels fill in by themselves; the tiles scene shows them best. Mono stacks and steps work, such as a Siril Ha stack. A target shot through two filters and combined in your edit uses Stack 2, so both sets of subs build up and count on the card.</p></details>
-    <details><summary>Does it change or move my files?</summary><p>No. It reads your subs, stack and final image. It writes only its projects, your videos and saved pictures, and the kept AstroWizard steps, which are hard links that take no extra space.</p></details>
-    <details><summary>Does it need the internet?</summary><p>Only for the plate solve (once per target), the Atlas's sky photos (kept once downloaded), the sample project and the update check. Analysing and making videos work offline; the atlas intro then uses the drawn sky.</p></details>
-    <details><summary>Windows or Mac?</summary><p>Both: Windows 10 or 11, and macOS 14 or newer on Apple Silicon or Intel. Update now is Windows only; on a Mac, the update bar opens the download page. <a href="/download/">Downloads</a>.</p></details>
+  <p class="acc-end"><button type="button" class="acc-close">Close Every feature</button></p>
   </div>
-</section>
+</details>
+<details class="acc" id="faq">
+  <summary><span class="acc-n">14</span><span class="acc-h"><h2>Questions</h2><span class="acc-s">Files, internet, telescopes, mosaics, Siril and Mac.</span></span><span class="acc-i" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+  <div class="acc-b hsec">
+  <dl class="qa">
+    <div><dt>Does it stack or edit my final picture?</dt><dd>No. It replays your work. Its own stack is only for the build-up, and the video ends on your own final image, untouched.</dd></div>
+    <div><dt>Do I need Stacking Wizard and AstroWizard?</dt><dd>They're what it was built around, but no. A Siril working folder works for the stacking and Siril's step recorder for the edit. With no stack at all, a single panel is lined up on one of its own subs, and with no edit steps the video goes straight from the stack to your final image.</dd></div>
+    <div><dt>Which telescopes does it work with?</dt><dd>Anything that saves FITS subs. DWARF and Seestar have their own star card layouts, and their files say where they pointed, which the plate solve uses. For other gear, type the target's name in Search near.</dd></div>
+    <div><dt>Mosaics, mono and two filters?</dt><dd>Mosaic panels fill in by themselves; the tiles scene shows them best. Mono stacks and steps work, such as a Siril Ha stack. A target shot through two filters and combined in your edit uses Stack 2, so both sets of subs build up and count on the card.</dd></div>
+    <div><dt>Does it change or move my files?</dt><dd>No. It reads your subs, stack and final image. It writes only its projects, your videos and saved pictures, and the kept AstroWizard steps, which are hard links that take no extra space.</dd></div>
+    <div><dt>Does it need the internet?</dt><dd>Only for the plate solve (once per target), the Atlas's sky photos (kept once downloaded), the sample project and the update check. Analysing and making videos work offline; the atlas intro then uses the drawn sky.</dd></div>
+    <div><dt>Windows or Mac?</dt><dd>Both: Windows 10 or 11, and macOS 14 or newer on Apple Silicon or Intel. Update now is Windows only; on a Mac, the update bar opens the download page. <a href="/download/">Downloads</a>.</dd></div>
+  </dl>
+  <p class="acc-end"><button type="button" class="acc-close">Close Questions</button></p>
+  </div>
+</details>
+</div>
 
   </div>
 </div>
@@ -655,24 +694,103 @@
 <script>
 {
   document.getElementById('yr').textContent = new Date().getFullYear();
-  // On this page: closed by default on narrow screens, and the current section is marked
-  const toc = document.getElementById('toc');
-  const narrow = window.matchMedia('(max-width: 1100px)');
-  const setOpen = () => { toc.open = !narrow.matches; };
-  setOpen();
-  if (narrow.addEventListener) narrow.addEventListener('change', setOpen);
-  toc.querySelector('summary').addEventListener('click', e => { if (!narrow.matches) e.preventDefault(); });
-  toc.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { if (narrow.matches) toc.open = false; }));
-  const links = new Map([...toc.querySelectorAll('a')].map(a => [a.getAttribute('href').slice(1), a]));
+  const byId = id => document.getElementById(id);
+  const calm = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const accs = [...document.querySelectorAll('details.acc')];
+  const toc = byId('toc');
+
+  // Phone: a Sections button that opens the same menu as a sheet
+  const btn = document.createElement('button');
+  btn.type = 'button'; btn.className = 'secs-btn'; btn.setAttribute('aria-haspopup', 'dialog');
+  btn.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span>Sections</span>';
+  const dlg = document.createElement('dialog');
+  dlg.className = 'secs'; dlg.setAttribute('aria-label', 'Sections');
+  dlg.innerHTML = '<div class="secs-top"><p class="toc-t">Sections</p><button type="button" class="secs-x" aria-label="Close">&times;</button></div><div class="secs-list"><ol><li><a href="#top"><i>&uarr;</i>Top of page</a></li></ol>' +
+    [...toc.children].filter(n => !n.classList.contains('toc-head')).map(n => n.outerHTML).join('') + '</div>';
+  document.body.append(btn, dlg);
+  const closeJump = () => { if (dlg.open) dlg.close(); };
+  btn.addEventListener('click', () => {
+    if (typeof dlg.showModal !== 'function') { go('idea', true); return; }
+    dlg.showModal();
+    const on = dlg.querySelector('a.on'); if (on) on.scrollIntoView({ block: 'center' });
+  });
+  dlg.addEventListener('click', e => { if (e.target === dlg || e.target.closest('.secs-x')) closeJump(); });
+  const hero = document.querySelector('.hiw-top');
+  if ('IntersectionObserver' in window && hero) new IntersectionObserver(es => btn.classList.toggle('show', !es[0].isIntersecting)).observe(hero);
+
+  // Open all / Close all
+  const allBtns = [...document.querySelectorAll('[data-all]')];
+  const syncAll = () => { const all = accs.every(d => d.open); allBtns.forEach(b => { b.textContent = all ? 'Close all' : 'Open all'; b.setAttribute('aria-pressed', String(all)); }); };
+  accs.forEach(d => d.addEventListener('toggle', syncAll));
+  allBtns.forEach(b => b.addEventListener('click', () => { const open = !accs.every(d => d.open); accs.forEach(d => { d.open = open; }); }));
+
+  // Going to a section opens it and puts its title under the header
+  function go(id, smooth) {
+    const el = byId(id); if (!el) return false;
+    if (el.matches('details.acc')) el.open = true;
+    el.scrollIntoView({ behavior: smooth && !calm() ? 'smooth' : 'auto', block: 'start' });
+    try { history.replaceState(null, '', id === 'top' ? location.pathname + location.search : '#' + id); } catch (e) {}
+    return true;
+  }
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[href^="#"]'); if (!a) return;
+    const id = decodeURIComponent(a.getAttribute('href').slice(1));
+    if (!id || !byId(id)) return;
+    e.preventDefault(); closeJump(); go(id, true);
+  });
+  const fromHash = () => { const id = decodeURIComponent(location.hash.slice(1)); if (id) go(id, false); };
+  fromHash();
+  window.addEventListener('hashchange', fromHash);
+  window.addEventListener('beforeprint', () => accs.forEach(d => { d.open = true; }));
+
+  // Closing from the foot of a long section keeps your place
+  document.querySelectorAll('.acc-close').forEach(b => b.addEventListener('click', () => {
+    const d = b.closest('details.acc'), s = d.querySelector('summary');
+    d.open = false;
+    if (s.getBoundingClientRect().top < 80) d.scrollIntoView({ block: 'start' });
+    s.focus({ preventScroll: true });
+  }));
+
+  // Scene tabs in Inside Make video
+  const tabs = [...document.querySelectorAll('.tabs [role=tab]')];
+  const panelOf = t => byId(t.getAttribute('aria-controls'));
+  function show(tab, focus) {
+    tabs.forEach(t => {
+      const on = t === tab, p = panelOf(t);
+      t.setAttribute('aria-selected', String(on)); t.tabIndex = on ? 0 : -1;
+      if (on) p.removeAttribute('hidden'); else p.setAttribute('hidden', 'until-found');
+    });
+    if (focus) tab.focus({ preventScroll: true });
+    const list = tab.parentElement;
+    list.scrollTo({ left: Math.max(0, tab.offsetLeft - 16), behavior: calm() ? 'auto' : 'smooth' });
+  }
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => show(t, false));
+    t.addEventListener('keydown', e => {
+      const j = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1 }[e.key];
+      if (j === undefined) return;
+      e.preventDefault(); show(tabs[(j + tabs.length) % tabs.length], true);
+    });
+    panelOf(t).addEventListener('beforematch', () => show(t, false));
+  });
+  document.querySelectorAll('.tab-next').forEach(b => b.addEventListener('click', () => {
+    show(byId('tab-' + b.dataset.to), true);
+    const list = document.querySelector('.tabs');
+    if (list.getBoundingClientRect().top < 72) list.scrollIntoView({ behavior: calm() ? 'auto' : 'smooth', block: 'start' });
+  }));
+
+  // Mark the section you're reading, in both menus
+  const links = [...document.querySelectorAll('.toc a, .secs a')];
+  const ids = [...new Set(links.map(a => a.getAttribute('href').slice(1)))].filter(id => id !== 'top');
   if ('IntersectionObserver' in window) {
     const seen = new Map();
-    const io = new IntersectionObserver(es => {
+    const spy = new IntersectionObserver(es => {
       es.forEach(e => seen.set(e.target.id, e.isIntersecting ? e.boundingClientRect.top : null));
       let best = null, top = Infinity;
       seen.forEach((t, id) => { if (t !== null && t < top) { top = t; best = id; } });
-      if (best) links.forEach((a, id) => a.classList.toggle('on', id === best));
+      if (best) links.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + best));
     }, { rootMargin: '-80px 0px -55% 0px' });
-    links.forEach((a, id) => { const s = document.getElementById(id); if (s) io.observe(s); });
+    ids.forEach(id => { const s = byId(id); if (s) spy.observe(s); });
   }
 }
 </script>
