@@ -15,7 +15,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2307080d'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%23ff7a59' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='2.6' fill='%23eceef6'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
 <style>
 /* VOICE occasion, hushed: a night-sky product page for imagers
    IDEA Stevie's own Star card: glassy navy panels, thin title type, spaced mono figures, over the night sky
@@ -117,15 +117,35 @@ ul.ticks b{color:var(--ink);font-weight:500}
 .news ul{margin:0;padding-left:20px;display:grid;gap:6px;color:var(--muted)}
 .news strong{color:var(--ink);font-weight:500}
 .news code{font-family:"JetBrains Mono",monospace;font-size:.9em}
-/* nightwindow */
-.nw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
-.nw-copy{display:grid;gap:20px;justify-items:start}
-.nw-icon{display:flex;align-items:center;gap:16px}
-.nw-icon img{width:72px;height:72px;border-radius:18px}
-.nw-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.nw-grid .panel{padding:18px;display:grid;gap:6px}
-.nw-grid b{font-family:Outfit,sans-serif;font-weight:400;font-size:19px}
-.nw-grid span{font-size:14px;color:var(--muted)}
+/* nightwindow: its own band in the app's colours (navy, sky blue, Orbitron) */
+.nwband{--nw-bg:#05070d;--nw-panel:#0d1422;--nw-line:#18213a;--nw-blue:#38bdf8;--nw-tx:#e2e8f0;--nw-soft:#94a3b8;position:relative;margin-top:clamp(24px,4vw,56px);background-color:var(--nw-bg);background-image:radial-gradient(1px 1px at 12% 22%,#cbd5e1,transparent),radial-gradient(1px 1px at 34% 64%,#94a3b8,transparent),radial-gradient(1.4px 1.4px at 58% 18%,#e2e8f0,transparent),radial-gradient(1px 1px at 72% 48%,#94a3b8,transparent),radial-gradient(1.2px 1.2px at 88% 30%,#cbd5e1,transparent),radial-gradient(1px 1px at 22% 86%,#94a3b8,transparent),radial-gradient(1px 1px at 80% 82%,#cbd5e1,transparent),radial-gradient(ellipse 80% 40% at 50% 0%,rgba(56,189,248,.10),transparent 70%);background-size:520px 520px,610px 610px,700px 700px,560px 560px,650px 650px,590px 590px,680px 680px,100% 100%;border-bottom:1px solid var(--nw-line);color:var(--nw-tx)}
+.nw-limb{position:absolute;left:0;right:0;top:-1px;width:100%;height:clamp(48px,8vw,120px);transform:translateY(-99%);display:block}
+.nw-inner{padding-block:clamp(28px,4vw,56px) clamp(56px,7vw,96px);display:grid;gap:clamp(20px,2.4vw,28px)}
+.nw-head{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.nw-brand{display:flex;align-items:center;gap:18px}
+.nw-logo{width:clamp(56px,6vw,76px);height:auto;flex:none;filter:drop-shadow(0 0 14px rgba(56,189,248,.35))}
+.nw-word{font-family:Orbitron,"JetBrains Mono",monospace;font-weight:500;font-size:clamp(30px,4.6vw,54px);letter-spacing:.12em;line-height:1}
+.nw-word span{color:var(--nw-blue);font-weight:700}
+.nw-tag{margin-top:8px;font-family:"JetBrains Mono",monospace;font-size:14px;letter-spacing:.06em;color:var(--nw-soft)}
+.nw-get{display:grid;gap:8px;justify-items:start;max-width:340px}
+.nw-get p{font-size:14px;color:var(--nw-soft)}
+.nw-btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:12px 22px;border-radius:8px;background:var(--nw-blue);color:#04121c;font:600 16px Inter,sans-serif;text-decoration:none;white-space:nowrap;box-shadow:0 0 24px rgba(56,189,248,.35);transition:transform .15s,box-shadow .15s}
+.nw-btn:hover{transform:translateY(-1px);box-shadow:0 0 32px rgba(56,189,248,.5)}
+.nw-btn small{font-weight:400;opacity:.75;font-size:14px}
+.nw-lede{font-size:clamp(17px,1.6vw,19px);color:var(--nw-soft);max-width:44em}
+.nw-shot{margin:0;border:1px solid #23304a;border-radius:10px;overflow:hidden;background:var(--nw-bg);box-shadow:0 30px 90px -30px rgba(56,189,248,.35)}
+.nw-bar{display:flex;align-items:center;gap:7px;height:32px;padding:0 12px;background:var(--nw-panel);border-bottom:1px solid var(--nw-line);font:12px "JetBrains Mono",monospace;color:var(--nw-soft)}
+.nw-bar i{width:10px;height:10px;border-radius:50%;background:#23304a}
+.nw-bar span{margin-left:8px}
+.nw-shot img{width:100%}
+.nw-cap{margin-top:-12px;font-size:14px;color:#7a889e}
+.nw-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.nw-grid div{padding:18px;display:grid;gap:6px;align-content:start;background:var(--nw-panel);border:1px solid var(--nw-line);border-radius:8px}
+.nw-grid b{font:500 15px "JetBrains Mono",monospace;color:var(--nw-blue)}
+.nw-grid span{font-size:14px;color:var(--nw-soft)}
+nav a.dot-st::before,nav a.dot-nw::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:7px;vertical-align:1px}
+nav a.dot-st::before{background:var(--coral)}
+nav a.dot-nw::before{background:#38bdf8}
 /* footer */
 footer{border-top:1px solid rgba(160,170,220,.1);padding-block:40px calc(40px + env(safe-area-inset-bottom,0px))}
 .foot{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px}
@@ -135,8 +155,9 @@ footer{border-top:1px solid rgba(160,170,220,.1);padding-block:40px calc(40px + 
 .foot-links{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:14px}
 .foot-links a{color:var(--ink);text-underline-offset:3px}
 @media(max-width:980px){.steps{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(220px,42%);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}.step{scroll-snap-align:start}.wide{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:820px){.hero-top,.nw,.foot{grid-template-columns:minmax(0,1fr)}.feat{grid-template-columns:minmax(0,1fr)}.plats{grid-template-columns:minmax(0,1fr)}.firsts{grid-template-columns:minmax(0,1fr)}.hero-top{align-items:start}}
-@media(max-width:600px){nav .opt{display:none}.brand span{font-size:18px}.steps{grid-auto-columns:78%}.pair{grid-template-columns:minmax(0,1fr)}.nw-grid{grid-template-columns:minmax(0,1fr)}.film{border-radius:12px}}
+@media(max-width:980px){.nw-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:820px){.hero-top,.foot{grid-template-columns:minmax(0,1fr)}.feat{grid-template-columns:minmax(0,1fr)}.plats{grid-template-columns:minmax(0,1fr)}.firsts{grid-template-columns:minmax(0,1fr)}.hero-top{align-items:start}}
+@media(max-width:600px){nav .opt{display:none}.brand span{font-size:18px}.steps{grid-auto-columns:78%}.pair{grid-template-columns:minmax(0,1fr)}.nw-grid{grid-template-columns:minmax(0,1fr)}.film{border-radius:12px}.nw-bar{display:none}.nw-word{letter-spacing:.08em}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 </style>
 </head>
@@ -148,8 +169,8 @@ footer{border-top:1px solid rgba(160,170,220,.1);padding-block:40px calc(40px + 
       <span>Cosmic Nightscapes</span>
     </a>
     <nav aria-label="Main">
-      <a class="opt" href="#stack-timelapse">Stack Timelapse</a>
-      <a class="opt" href="#nightwindow">NightWindow</a>
+      <a class="opt dot-st" href="#stack-timelapse">Stack Timelapse</a>
+      <a class="opt dot-nw" href="#nightwindow">NightWindow</a>
       <a href="#download">Download</a>
       <a class="ig" href="https://www.instagram.com/cosmic.nightscapes/" aria-label="Instagram @Cosmic.Nightscapes"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
     </nav>
@@ -283,19 +304,33 @@ footer{border-top:1px solid rgba(160,170,220,.1);padding-block:40px calc(40px + 
   </div>
 </section>
 
-<section class="band" id="nightwindow" style="padding-top:0">
-  <div class="wrap nw">
-    <div class="nw-copy">
-      <div class="nw-icon"><img src="assets/nightwindow-icon.png" alt="" width="72" height="72"><h2>NightWindow</h2></div>
-      <p class="lede">Is tonight worth setting up? NightWindow scores every hour for imaging at your location and finds the best clear window in astronomical darkness.</p>
-      <a class="btn btn-ghost" id="nw-btn" href="https://github.com/Cosmic-Nightscapes/NightWindow/releases/latest/download/NightWindow.exe">Download for Windows <small id="nw-meta"></small></a>
-      <p class="note">Free, portable .exe for Windows. It tells you when there's an update.</p>
+<section class="nwband" id="nightwindow" aria-labelledby="nw-title">
+  <svg class="nw-limb" viewBox="0 0 1440 140" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="nwlimb" x1="0" x2="1"><stop offset="0" stop-color="#38bdf8" stop-opacity="0"/><stop offset=".5" stop-color="#38bdf8"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></linearGradient></defs><path d="M0 140 Q720 -10 1440 140 Z" fill="#05070d"/><path d="M0 140 Q720 -10 1440 140" fill="none" stroke="url(#nwlimb)" stroke-width="2"/></svg>
+  <div class="wrap nw-inner">
+    <div class="nw-head">
+      <div class="nw-brand">
+        <svg class="nw-logo" viewBox="0 0 64 64" aria-hidden="true"><defs><radialGradient id="nwlg" cx="50%" cy="40%" r="60%"><stop offset="0" stop-color="#16324f"/><stop offset="1" stop-color="#070b14"/></radialGradient></defs><circle cx="32" cy="32" r="30" fill="url(#nwlg)" stroke="#38bdf8" stroke-opacity=".55" stroke-width="2"/><path d="M18 42 L32 18 L46 42" fill="none" stroke="#38bdf8" stroke-width="2.4" stroke-linejoin="round"/><path d="M23 42 h18" stroke="#38bdf8" stroke-width="2.4"/><circle cx="44" cy="20" r="2.2" fill="#e2e8f0"/><circle cx="20" cy="24" r="1.3" fill="#cbd5e1"/><circle cx="36" cy="12" r="1" fill="#cbd5e1"/></svg>
+        <div>
+          <h2 id="nw-title" class="nw-word">NIGHT<span>WINDOW</span></h2>
+          <p class="nw-tag">Clear-sky planner for wherever you are</p>
+        </div>
+      </div>
+      <div class="nw-get">
+        <a class="nw-btn" id="nw-btn" href="https://github.com/Cosmic-Nightscapes/NightWindow/releases/latest/download/NightWindow.exe">Download for Windows <small id="nw-meta"></small></a>
+        <p>Free, portable .exe. No installer, and it tells you when there's an update.</p>
+      </div>
     </div>
+    <p class="nw-lede">Is tonight worth setting up? NightWindow scores every hour for imaging at your location and finds the best clear window in astronomical darkness.</p>
+    <figure class="nw-shot">
+      <div class="nw-bar" aria-hidden="true"><i></i><i></i><i></i><span>NightWindow</span></div>
+      <img src="assets/nightwindow-dashboard.jpg" alt="NightWindow dashboard: imaging score 87 out of 100, clear sky, seeing 1.4 arcseconds, transparency 9 of 10, and the hour-by-hour grid for the next two nights" width="1440" height="900" loading="lazy">
+    </figure>
+    <p class="nw-cap">Sample forecast for McDonald Observatory, Texas, on a clear December evening.</p>
     <div class="nw-grid">
-      <div class="panel"><b>Hour by hour</b><span>Imaging score, low, mid and high cloud, humidity, dew point and wind for the coming week.</span></div>
-      <div class="panel"><b>Seeing and transparency</b><span>From 7Timer! for about three nights ahead, folded into the score.</span></div>
-      <div class="panel"><b>Moon and planets</b><span>Moon phase and where the Moon and planets are tonight, worked out on your computer.</span></div>
-      <div class="panel"><b>Kp index</b><span>Geomagnetic activity from NOAA, for aurora nights.</span></div>
+      <div><b>Hour by hour</b><span>Imaging score, low, mid and high cloud, humidity, dew point and wind for the coming week.</span></div>
+      <div><b>Seeing and transparency</b><span>From 7Timer! for about three nights ahead, folded into the score.</span></div>
+      <div><b>Moon and planets</b><span>Moon phase and where the Moon and planets are tonight, worked out on your computer.</span></div>
+      <div><b>Kp index</b><span>Geomagnetic activity from NOAA, for aurora nights.</span></div>
     </div>
   </div>
 </section>
