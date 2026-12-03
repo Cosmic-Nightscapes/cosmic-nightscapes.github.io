@@ -16,15 +16,25 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/site.css?v=3">
+<script src="/assets/menu.js" defer></script>
 </head>
 <body>
 <header>
   <div class="wrap">
-    <a class="brand" href="/" aria-label="Cosmic Nightscapes home">
-      <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="10" fill="none" stroke="#ff7a59" stroke-width="1.6"/><circle cx="16" cy="16" r="14.5" fill="none" stroke="rgba(160,170,220,.35)" stroke-width="1"/><circle cx="16" cy="16" r="2.6" fill="#eceef6"/></svg>
-      <span>Cosmic Nightscapes</span>
-    </a>
+    <div class="brand">
+      <details class="site-menu">
+        <summary aria-label="Site menu"><svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="10" fill="none" stroke="#ff7a59" stroke-width="1.6"/><circle cx="16" cy="16" r="14.5" fill="none" stroke="rgba(160,170,220,.35)" stroke-width="1"/><circle cx="16" cy="16" r="2.6" fill="#eceef6"/></svg><svg class="sm-caret" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></summary>
+        <div class="sm-pop">
+          <a class="sm-st" href="/#stack-timelapse"><b aria-hidden="true"></b><span>Stack Timelapse<small>Your stack building up, as a video</small></span></a>
+          <a class="sm-nw" href="/#nightwindow"><b aria-hidden="true"></b><span>NightWindow<small>Is tonight worth setting up?</small></span></a>
+          <a class="sm-hiw" href="/how-it-works/"><b aria-hidden="true"></b><span>How it works<small>Every step and setting, explained</small></span></a>
+          <a class="sm-dl" href="/download/" aria-current="page"><b aria-hidden="true"></b><span>Downloads<small>Both apps, free, with release notes</small></span></a>
+          <a class="sm-ig" href="https://www.instagram.com/cosmic.nightscapes/"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>Instagram<small>@Cosmic.Nightscapes</small></span></a>
+        </div>
+      </details>
+      <a class="brand-home" href="/"><span>Cosmic Nightscapes</span></a>
+    </div>
     <nav aria-label="Main">
       <a class="opt dot-st" href="/#stack-timelapse">Stack Timelapse</a>
       <a class="opt dot-nw" href="/#nightwindow">NightWindow</a>
