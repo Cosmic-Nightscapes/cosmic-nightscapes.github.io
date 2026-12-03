@@ -5,7 +5,8 @@ Served by GitHub Pages at https://cosmicnightscapes.com.
 
 - `index.html`: the home page, information about both apps (no download buttons).
 - `download/index.html`: the Downloads page at /download/, for both apps.
-- `assets/site.css`: styles shared by both pages.
+- `how-it-works/index.html`: the detailed How it works page at /how-it-works/ (pictures in `assets/hiw/`).
+- `assets/site.css`: styles shared by all pages.
 
 The download buttons use each app's `releases/latest/download/<file>` links and read the
 version and release notes from the GitHub API, so the site follows every new release

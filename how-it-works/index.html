@@ -1,0 +1,679 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How it works · Cosmic Nightscapes</title>
+<meta name="description" content="How Stack Timelapse turns your raw astrophotography subs, your stack and your edit steps into one video: what it needs, what happens to every sub, each scene of the video, plate solving, the star card and the Atlas.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta property="og:title" content="How Stack Timelapse works">
+<meta property="og:description" content="From raw subs to a video of the whole journey: the workflow, the processing order and every feature.">
+<meta property="og:image" content="https://cosmicnightscapes.com/assets/stack-timelapse-poster.jpg">
+<meta property="og:url" content="https://cosmicnightscapes.com/how-it-works/">
+<link rel="canonical" href="https://cosmicnightscapes.com/how-it-works/">
+<meta name="theme-color" content="#07080d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2307080d'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%23ff7a59' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='2.6' fill='%23eceef6'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Cosmic Nightscapes home">
+      <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="10" fill="none" stroke="#ff7a59" stroke-width="1.6"/><circle cx="16" cy="16" r="14.5" fill="none" stroke="rgba(160,170,220,.35)" stroke-width="1"/><circle cx="16" cy="16" r="2.6" fill="#eceef6"/></svg>
+      <span>Cosmic Nightscapes</span>
+    </a>
+    <nav aria-label="Main">
+      <a class="opt dot-st" href="/#stack-timelapse">Stack Timelapse</a>
+      <a class="opt dot-nw" href="/#nightwindow">NightWindow</a>
+      <a class="opt" href="/how-it-works/" aria-current="page">How it works</a>
+      <a class="nav-dl" href="/download/">Download</a>
+      <a class="ig" href="https://www.instagram.com/cosmic.nightscapes/" aria-label="Instagram @Cosmic.Nightscapes"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hiw-top">
+  <div class="wrap">
+    <p class="eyebrow">How it works</p>
+    <h1>How Stack Timelapse works</h1>
+    <p class="lede">Stack Timelapse doesn't edit your picture. It replays how you made it: every sub landing on the stack, each step of your edit, and the finished image, with the sky named and your numbers on a card. This page covers what it needs, what it does and in what order, and every setting along the way.</p>
+    <div class="facts">
+      <div><b>5 steps</b><span>Basic mode walks you through them</span></div>
+      <div><b>~1 min</b><span>to analyse 833 subs</span></div>
+      <div><b>~2 min</b><span>for the first video, about 40 s after that</span></div>
+      <div><b>10–30 s</b><span>to change text and timing afterwards</span></div>
+    </div>
+    <p class="fine">Times from an 833-sub, two-panel DWARF mosaic on a desktop PC. Yours depend on your computer and how many subs you have.</p>
+  </div>
+</section>
+
+<div class="wrap hiw">
+  <details class="toc" id="toc" open>
+    <summary>On this page</summary>
+    <ol>
+      <li><a href="#idea"><i>01</i>The idea</a></li>
+      <li><a href="#need"><i>02</i>What you bring</a></li>
+      <li><a href="#modes"><i>03</i>Basic or Advanced</a></li>
+      <li><a href="#steps"><i>04</i>The five steps</a></li>
+      <li><a href="#analyse"><i>05</i>Inside Analyse</a></li>
+      <li><a href="#video"><i>06</i>Inside Make video</a></li>
+      <li><a href="#edit-steps"><i>07</i>Your edit, replayed</a></li>
+      <li><a href="#update"><i>08</i>Change it afterwards</a></li>
+      <li><a href="#plate-solve"><i>09</i>Plate solve and labels</a></li>
+      <li><a href="#star-card"><i>10</i>The star card</a></li>
+      <li><a href="#atlas"><i>11</i>The Atlas</a></li>
+      <li><a href="#projects"><i>12</i>Projects and privacy</a></li>
+      <li><a href="#features"><i>13</i>Every feature</a></li>
+      <li><a href="#faq"><i>14</i>Questions</a></li>
+      <li><a href="#nightwindow"><i>15</i>NightWindow</a></li>
+    </ol>
+  </details>
+
+  <div class="hiw-body">
+
+<!-- 01 -->
+<section class="hsec" id="idea">
+  <p class="num">01</p>
+  <h2>One video of the whole journey</h2>
+  <div class="prose">
+    <p>A finished astrophoto hides the hours behind it: hundreds of noisy subs, a stack, and a chain of edits. Stack Timelapse puts all of it on screen. It takes the subs you shot, the stack you made, the steps your editing software saved and your final picture, and builds a video that starts on the first noisy sub and ends on your finished image.</p>
+  </div>
+  <div class="io" aria-label="What goes in and what comes out">
+    <div class="box">
+      <h4>You bring</h4>
+      <ul>
+        <li>Raw subs<small>the single exposures, as FITS</small></li>
+        <li>Your stack<small>from Stacking Wizard or Siril</small></li>
+        <li>Your edit steps<small>from AstroWizard or Siril</small></li>
+        <li>Your final image<small>JPEG, PNG, TIFF or FITS</small></li>
+      </ul>
+    </div>
+    <span class="arrow" aria-hidden="true">→</span>
+    <div class="box core">
+      <h4>Stack Timelapse</h4>
+      <ul>
+        <li>Analyse<small>calibrates, lines up and stacks every sub, recording the build-up</small></li>
+        <li>Make video<small>restacks the subs and renders each scene, from the sky search to the title card</small></li>
+      </ul>
+    </div>
+    <span class="arrow" aria-hidden="true">→</span>
+    <div class="box">
+      <h4>You get</h4>
+      <ul>
+        <li>A video<small>for Instagram, YouTube or a phone screen</small></li>
+        <li>A labelled picture<small>every nebula, cluster and bright star named</small></li>
+        <li>A star card<small>your session's numbers on glass tiles</small></li>
+      </ul>
+    </div>
+  </div>
+  <p class="note">It never changes your stack or your final image. What people see at the end of the video is your own finished picture.</p>
+</section>
+
+<!-- 02 -->
+<section class="hsec" id="need">
+  <p class="num">02</p>
+  <h2>What you bring</h2>
+  <p class="lede">Only the raw subs are a must. Everything else makes the video richer, and the app finds most of it by itself.</p>
+  <div class="grid2">
+    <div class="box"><h3>Raw subs <span class="tag need">Needed</span></h3><p>The single exposures as FITS files (<code>.fit</code>, <code>.fits</code>, <code>.fts</code>, and Siril's compressed <code>.fz</code>). Colour or mono, in one folder or many: one per night or per mosaic panel is fine. DWARF's <code>failed_</code> subs are skipped, and the small <code>._</code> files a Mac leaves on memory cards are ignored.</p></div>
+    <div class="box"><h3>Your stack <span class="tag rec">Recommended</span></h3><p>The plain, linear stack from Stacking Wizard (the <code>…wizardstack_NNNf.fits</code> file) and its receipts file. Every sub is lined up and colour-matched to it, and mosaics need it. A Siril working folder works too: the app reads the sequence Siril registered and its stacked result. With no stack at all, a single-panel target is lined up on one of its own subs.</p></div>
+    <div class="box"><h3>Your final image <span class="tag rec">Recommended</span></h3><p>Your finished picture as JPEG, PNG, TIFF or FITS, at any size: a 4× print export is fine, because it's lined up with the stack by its stars. It's used for the crop, the title card, the plate solve and the star card.</p></div>
+    <div class="box"><h3>Edit steps <span class="tag">Optional</span></h3><p>The snapshots your editing software saves after each step: AstroWizard's <code>_AW</code> step files, which Stack Timelapse keeps safe for you (<a href="#edit-steps">see how</a>), or the Siril step recorder's snapshots. Without them, the video goes straight from the stack to your final image.</p></div>
+    <div class="box"><h3>Darks <span class="tag">Optional</span></h3><p>A folder of master darks. Each sub is calibrated with the dark closest to its own sensor temperature. Only darks are applied: flat and bias folders are skipped. Siril's registered frames are already calibrated, so they need none.</p></div>
+    <div class="box"><h3>A second stack <span class="tag">Optional</span></h3><p>Shot the same target through two filters, stacked them apart and combined them in your edit (IRCUT and LP on a Seestar, Astro and Duo-Band on a DWARF)? Turn on Stack 2 and both stacks' subs build up together and count on the card.</p></div>
+  </div>
+<pre class="tree" aria-label="A typical target folder"><em>Flaming Star + Tadpoles/</em>
+├── Night 1/<span>                          raw subs (one folder per night or panel)
+</span>├── Night 2/
+├── darks/<span>                            master darks
+</span>├── …_wizardstack_833f.fits<span>           the Stacking Wizard stack
+</span>├── …_wizardstack_833f_receipts.txt<span>   the subs it kept
+</span>├── AW steps kept/<span>                    your edit steps, kept by Stack Timelapse
+</span>└── final.jpg<span>                         your finished picture</span></pre>
+  <p class="note">A typical target folder. <b style="color:var(--muted)">Fill from target folder</b> finds each of these by itself; you only check what it picked.</p>
+</section>
+
+<!-- 03 -->
+<section class="hsec" id="modes">
+  <p class="num">03</p>
+  <h2>Basic or Advanced</h2>
+  <p class="lede">A switch in the top bar sets how much you see. New installs start in Basic, and the app remembers your choice.</p>
+  <div class="grid2">
+    <div class="box">
+      <h3>Basic</h3>
+      <p>One step at a time. Each step says what to do, and <b>Next</b> opens when it's done.</p>
+      <div class="chips"><span>1 Inputs</span><i>→</i><span class="opt-step">2 Plate solve</span><i>→</i><span>3 Analyse</span><i>→</i><span class="opt-step">4 Star card</span><i>→</i><span>5 Make video</span></div>
+      <p>The dashed steps only appear when you switch on sky labels, the atlas intro or the star card, and they never hold up the steps after them. <b>Advanced features</b>, under Make video, opens every setting from Advanced. A finished project reopens on Make video with <b>Update video</b> ready.</p>
+    </div>
+    <div class="box">
+      <h3>Advanced</h3>
+      <p>The full window. An icon menu of pages on the left (<b>Inputs, Steps, Text, Video, Look, Labels, Star card</b>), the preview with its play bar on the right, and the action bar along the bottom: <b>1 Analyse subs</b>, <b>2 Make video</b>, <b>Update last video</b>, and <b>Details</b> for the full log of what the app is doing.</p>
+      <p>Every page has a round <b>?</b> next to its title that opens the guide for that page, and every setting has a tip when you hover it.</p>
+    </div>
+  </div>
+  <div class="split">
+    <div class="prose">
+      <h3>The start screen</h3>
+      <p>The app opens on <b>Make a video</b> (the whole timelapse) with your latest project ready to continue, plus <b>Plate solve</b> and <b>Star card</b> for any picture and the <b>Atlas</b> for planning. Your recent projects sit underneath with a thumbnail, subs, hours and date. The background is a soft copy of your latest final image.</p>
+      <p><b>New here?</b> "Try a sample project" saves 40 subs of the Wizard Nebula (33 MB) where you choose and fills in step 1 for you, so you can learn the steps on real data before using your own.</p>
+    </div>
+    <figure class="shot"><img src="/assets/start-screen.jpg" alt="Stack Timelapse start screen with Make a video, Plate solve, Star card and Atlas tiles" width="1280" height="800" loading="lazy"><figcaption>The start screen.</figcaption></figure>
+  </div>
+</section>
+
+<!-- 04 -->
+<section class="hsec" id="steps">
+  <p class="num">04</p>
+  <h2>The workflow, step by step</h2>
+  <p class="lede">The same five steps for every target. Steps 2 and 4 are optional extras, and their place in the order matters.</p>
+  <ol class="flow">
+    <li>
+      <div class="body">
+        <h3>Inputs <span class="when">Pick your target</span></h3>
+        <p>Press <b>Fill from target folder…</b> (or drop the folder onto the window). The app finds your subs, darks, stack and its receipts file, your final image and your edit steps, and sets the title from the folder name. Hover any file for its full path; the folder button next to it picks another.</p>
+        <ul>
+          <li><b>Receipts:</b> which subs your stack used. When a folder holds several stacks, pick the receipts file for yours; <b>None</b> uses every sub.</li>
+          <li><b>Stack 2:</b> a second stack of the same target through another filter.</li>
+          <li><b>Subs to use:</b> 0 for all, or a number such as 60 for a quick try, spread evenly through the session.</li>
+          <li><b>Video orientation:</b> As shot, Turned left 90°, Turned right 90° or Upside down. Turned 90° makes a landscape picture fill a phone screen, and everything turns together.</li>
+          <li><b>Extras in your video:</b> include the plate solve (sky labels), the star card and the atlas animation, and whether to return to the final image after the card.</li>
+        </ul>
+      </div>
+    </li>
+    <li class="optional">
+      <div class="body">
+        <h3>Plate solve <span class="when">Optional · before Analyse</span></h3>
+        <p>Press <b>Plate solve this picture</b> on your final image, then tick the labels you want and pick when they show. Doing it before Analyse means the sky labels and the atlas intro are in your very first video. Forgot? Make video plate solves the stack by itself when it needs to. It needs the internet once per target.</p>
+      </div>
+    </li>
+    <li>
+      <div class="body">
+        <h3>Analyse subs <span class="when">The heavy lifting</span></h3>
+        <p>Every sub is calibrated, debayered, lined up on your stack and added to it, while you watch the stack build up on the right. Afterwards the slider and <b>Play</b> replay it. The result is saved as a project, so you only analyse once per target. <a href="#analyse">What happens inside</a>.</p>
+      </div>
+    </li>
+    <li class="optional">
+      <div class="body">
+        <h3>Star card <span class="when">Optional · after Analyse</span></h3>
+        <p>Press <b>DWARF</b>, <b>Seestar</b>, <b>My smart telescope</b> or <b>Dedicated rig</b> under Start from a layout. Because the subs are analysed by now, the integration, nights, exposure and the rest fill in by themselves. Click any tile to change it and choose when the card shows in the video.</p>
+      </div>
+    </li>
+    <li>
+      <div class="body">
+        <h3>Make video <span class="when">Title it and render</span></h3>
+        <p>Type a title and press <b>Make video</b>. When it's done, <b>Open video</b> or <b>Show in folder</b>. A video that's already there is never overwritten without asking: save it as a new file (a name like <code>name_v2.mp4</code> is filled in) or overwrite it. To tweak the result afterwards, see <a href="#update">Change it afterwards</a>.</p>
+      </div>
+    </li>
+  </ol>
+  <figure class="shot"><img src="/assets/hiw/app-inputs.jpg" alt="Basic mode, step 1 of 5: the Inputs page with the files it found and the Extras in your video switches" width="1440" height="900" loading="lazy"><figcaption>Basic, step 1 of 5: Inputs, with the extras switched on.</figcaption></figure>
+</section>
+
+<!-- 05 -->
+<section class="hsec" id="analyse">
+  <p class="num">05</p>
+  <h2>Inside Analyse: what happens to every sub</h2>
+  <p class="lede">Analyse is the first of two passes over your subs. It works out where each sub belongs and how bright it should be, and records the whole build-up so you can scrub through it. In order:</p>
+  <ol class="pipe">
+    <li><span class="k">01</span><div><h3>Find the subs</h3><p>Every FITS file in your sub folders is read for its date and time, exposure, sensor temperature, gain, Bayer pattern and mosaic panel. Stacks, calibration masters, step files and folders named dark, flat, bias or cache are never mistaken for subs.</p></div></li>
+    <li><span class="k">02</span><div><h3>Keep the subs your stack used</h3><p>The Stacking Wizard receipts file lists the subs it kept, so rejected ones stay out of the video too. When one run saved several stacks (each panel, then the mosaic), only the subs of your stack are taken. With Stack 2, its subs are found even when they sit in another folder.</p></div></li>
+    <li><span class="k">03</span><div><h3>Set the canvas</h3><p>Your linear stack becomes the canvas: it decides where every sub goes and what its colours should be. If the stack looks already stretched, you're warned. With no stack, a reference sub is used. If you turned the video, the canvas is turned first.</p></div></li>
+    <li><span class="k">04</span><div><h3>Calibrate</h3><p>The master dark nearest the sub's sensor temperature is subtracted, with a small offset so faint noise doesn't clip at zero.</p></div></li>
+    <li><span class="k">05</span><div><h3>Debayer</h3><p>Colour subs are turned into full colour using the Bayer pattern in their header (RGGB, BGGR, GRBG or GBRG). Mono subs stay mono.</p></div></li>
+    <li><span class="k">06</span><div><h3>Find stars and line up</h3><p>Up to 250 stars are found in each sub and matched to the canvas by the triangles they form, then refined with a robust fit that ignores stray matches. Each panel's last match is the next sub's starting guess, so mosaic panels fill in by themselves. A sub that can't be lined up, or lands outside the canvas, is left out and counted in the log.</p></div></li>
+    <li><span class="k">07</span><div><h3>Warp and match levels</h3><p>The sub is warped onto its part of the canvas and its brightness and colour are matched to the stack, which evens out haze, sky glow and seams between panels. Stars are left out of that fit so they can't skew it.</p></div></li>
+    <li><span class="k">08</span><div><h3>Add to the running stack</h3><p>A running average and spread are kept for every pixel, updated only where the sub landed. Stack 2's subs are matched through their own stack first, and count for less when they're noisier on Stack 1's colours, so the build-up never gets noisier when they arrive.</p></div></li>
+    <li><span class="k">09</span><div><h3>Measure</h3><p>After every sub the signal-to-noise ratio is measured on the same nebula and background pixels each time, so the numbers are comparable from the first sub to the last. That's the SNR and the falling noise line in the video. Preview pictures are kept for the play bar.</p></div></li>
+  </ol>
+  <div class="note-box"><p><b>Several things at once.</b> Subs are loaded and their stars found several at a time, lined up in shooting order, warped several at a time and added in order, so the result is the same as doing them one by one. Analyse uses your processor's cores less one, so the window stays responsive, and no more than your free memory allows.</p></div>
+  <div class="strip">
+    <figure><img src="/assets/hiw/buildup-55.jpg" alt="The stack after 55 subs: grainy and noisy" width="480" height="480" loading="lazy"><figcaption>55 subs</figcaption></figure>
+    <figure><img src="/assets/hiw/buildup-157.jpg" alt="The stack after 157 subs" width="480" height="480" loading="lazy"><figcaption>157 subs</figcaption></figure>
+    <figure><img src="/assets/hiw/buildup-448.jpg" alt="The stack after 448 subs" width="480" height="480" loading="lazy"><figcaption>448 subs</figcaption></figure>
+    <figure><img src="/assets/hiw/buildup-833.jpg" alt="The stack after all 833 subs: smooth and clean" width="480" height="480" loading="lazy"><figcaption>833 subs</figcaption></figure>
+  </div>
+  <p class="note">The Flaming Star and Tadpoles as the stack grows: the same frame of the video after 55, 157, 448 and 833 subs.</p>
+  <div class="prose">
+    <h3>The second pass, in Make video</h3>
+    <p>Make video stacks the subs again, this time with <b>outlier rejection</b>: a pixel more than 3 sigma from the first pass's average is left out (Look &gt; Outlier rejection), so satellites, aircraft and hot pixels don't flash into the build-up. Then one gentle, linked stretch, measured inside your final framing with a dark neutral background, colours every frame, so the stack looks the same from the first sub to the last.</p>
+  </div>
+</section>
+
+<!-- 06 -->
+<section class="hsec" id="video">
+  <p class="num">06</p>
+  <h2>Inside Make video: scene by scene</h2>
+  <p class="lede">The story video runs about 25 seconds before any extras. Every length below is a setting on the Video page, and most can be changed after the video is made.</p>
+  <div class="tl">
+    <div class="tl-bar" role="img" aria-label="Default story video timeline: hold first sub 0.6 s, stacking 8 s, hold full stack 1 s, crop 2.4 s, seven edit steps 10.2 s, title card 3 s">
+      <span style="flex:.6;background:#7cc4e8"></span>
+      <span style="flex:8;background:#7cc4e8">Stacking</span>
+      <span style="flex:1;background:#a9d8ef"></span>
+      <span style="flex:2.4;background:#c9b6f2">Crop</span>
+      <span style="flex:10.15;background:#ff9a7f">Edit steps</span>
+      <span style="flex:3;background:#ffd2a6">Title</span>
+    </div>
+    <ul class="tl-key">
+      <li style="--c:#7cc4e8">Hold first sub <b>0.6 s</b></li>
+      <li style="--c:#7cc4e8">Stacking <b>8 s</b></li>
+      <li style="--c:#a9d8ef">Hold full stack <b>1 s</b></li>
+      <li style="--c:#c9b6f2">Crop <b>2.4 s</b></li>
+      <li style="--c:#ff9a7f">Each edit step <b>1.45 s</b>, up to 7</li>
+      <li style="--c:#ffd2a6">Title card <b>3 s</b></li>
+    </ul>
+    <ul class="tl-key">
+      <li style="--c:transparent;outline:0">Extras:</li>
+      <li style="--c:#34495e">Atlas intro first <b>~15 s</b></li>
+      <li style="--c:#e2e8f0">Sky labels <b>3 s</b></li>
+      <li style="--c:#b48cff">Star card <b>4 s</b></li>
+    </ul>
+  </div>
+
+  <div class="scene">
+    <div class="txt">
+      <p class="t">Optional · Atlas intro</p>
+      <h3>The search</h3>
+      <p>The video opens on the night sky as it stood from your place at the time of your first sub. The view glides in from about 40° away, swings past the target, locks on with <b>TARGET FOUND</b> and the target's real name from the plate solve, holds, then zooms onto exactly what your first stack frame shows and fades into the first sub. <a href="#atlas">Its settings</a>.</p>
+    </div>
+    <div class="frames">
+      <figure><img src="/assets/hiw/scene-search.jpg" alt="Atlas intro: searching across the Milky Way" width="720" height="405" loading="lazy"><figcaption>Searching</figcaption></figure>
+      <figure><img src="/assets/hiw/scene-found.jpg" alt="Atlas intro: target found, California Nebula" width="720" height="405" loading="lazy"><figcaption>Target found</figcaption></figure>
+      <figure><img src="/assets/hiw/scene-zoom.jpg" alt="Atlas intro: zooming onto the picture's outline" width="720" height="405" loading="lazy"><figcaption>Zoom to your frame</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="scene">
+    <div class="txt">
+      <p class="t">Act 1 · Stacking</p>
+      <h3>The stack builds up</h3>
+      <p>Subs land one by one. The overlay counts the integration time, the subs, the night they were shot and the SNR, and draws the noise falling. <b>Video &gt; Stacking scene</b> picks the look:</p>
+      <ul>
+        <li><b>tiles:</b> each sub lands on a wide stage at its real position and angle, opening close on the first sub and pulling back. Made for mosaics.</li>
+        <li><b>frame:</b> the stack builds up full screen inside your crop, from one noisy sub to the clean stack.</li>
+        <li><b>auto:</b> tiles for mosaics, frame for single panels.</li>
+      </ul>
+    </div>
+    <div class="frames">
+      <figure><img src="/assets/hiw/scene-firstsub.jpg" alt="The first sub, very noisy" width="720" height="405" loading="lazy"><figcaption>Sub 1</figcaption></figure>
+      <figure><img src="/assets/hiw/scene-stacking.jpg" alt="The stack part way through" width="720" height="405" loading="lazy"><figcaption>Sub 50 of 170</figcaption></figure>
+      <figure><img src="/assets/hiw/scene-stacked.jpg" alt="The full stack" width="720" height="405" loading="lazy"><figcaption>All 170</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="scene">
+    <div class="txt">
+      <p class="t">Act 2 · Crop</p>
+      <h3>Into your framing</h3>
+      <p>Your final framing is outlined on the stack, then the camera moves into it. You set that framing on the Video page: drag the white frame on your final image (or click where it should go), use the mouse wheel to zoom, and double-click to centre it. The edit steps and the title card use the same framing.</p>
+    </div>
+    <figure class="shot"><img src="/assets/hiw/app-video.jpg" alt="The Video page: style, stacking scene, format and the crop frame on the final image" width="1440" height="900" loading="lazy"><figcaption>The Video page: style, format and the crop.</figcaption></figure>
+  </div>
+
+  <div class="scene">
+    <div class="txt">
+      <p class="t">Act 3 · Edit steps</p>
+      <h3>Your edit, step by step</h3>
+      <p>Each saved step of your edit sweeps in with a wipe and its name: gradient removal, stretch, star removal, tone curve, stars back and the rest. Stretch and Tone curve also show a histogram, and Tone curve draws your real curve. <a href="#edit-steps">How steps are found and named</a>.</p>
+    </div>
+    <div class="frames">
+      <figure><img src="/assets/hiw/scene-gradient.jpg" alt="Edit step: gradient removal" width="720" height="405" loading="lazy"><figcaption>Gradient removal</figcaption></figure>
+      <figure><img src="/assets/hiw/scene-stretch.jpg" alt="Edit step: stretch" width="720" height="405" loading="lazy"><figcaption>Stretch</figcaption></figure>
+      <figure><img src="/assets/hiw/scene-starless.jpg" alt="Edit step: star removal" width="720" height="405" loading="lazy"><figcaption>Star removal</figcaption></figure>
+      <figure><img src="/assets/hiw/scene-curve.jpg" alt="Edit step: tone curve" width="720" height="405" loading="lazy"><figcaption>Tone curve</figcaption></figure>
+      <figure><img src="/assets/hiw/scene-starsback.jpg" alt="Edit step: stars back" width="720" height="405" loading="lazy"><figcaption>Stars back</figcaption></figure>
+      <figure><img src="/assets/hiw/scene-final.jpg" alt="The final edit" width="720" height="405" loading="lazy"><figcaption>Final edit</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="scene">
+    <div class="txt">
+      <p class="t">Act 4 · Title card, labels and card</p>
+      <h3>Your finished picture</h3>
+      <p>If your final image had more work done after the last saved step, a <b>Final touches</b> wipe lands on it, so the colour doesn't jump. The title card then holds on your finished picture.</p>
+      <p>Sky labels and the star card go wherever you put them. Labels fade in over the full stack, the crop, an edit step or the title card, keeping clear of the text. The card can open the video, follow the stacking, come at the crop or an edit step, or close the video, fading in over a softened picture; at the end it can return to the final image or finish on the card.</p>
+    </div>
+    <div class="frames two">
+      <figure><img src="/assets/hiw/scene-labels.jpg" alt="Sky labels over the final image: dark nebulae and stars named" width="720" height="405" loading="lazy"><figcaption>Sky labels</figcaption></figure>
+      <figure><img src="/assets/star-card.jpg" alt="A star card for the California Nebula" width="720" height="900" loading="lazy" style="aspect-ratio:16/9;object-fit:cover;object-position:50% 20%"><figcaption>Star card</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="grid2" style="margin-top:8px">
+    <div class="box">
+      <h3>Two styles</h3>
+      <p><b>story</b> (the default) is everything above. <b>panel</b> is the classic look: the same frames under an info box with the title, integration, subs and SNR graph that you can drag anywhere, with a crossfade to the final image in place of the crop scene. Both replay your edit steps and can show the labels and the card.</p>
+    </div>
+    <div class="box">
+      <h3>Format</h3>
+      <ul>
+        <li><b>Aspect:</b> 9:16, 16:9, 4:5, 1:1 or source. Until you choose, it's picked from your final image's shape so nothing is cut off.</li>
+        <li><b>Resolution</b> (short side): 1080, 1440 or 2160.</li>
+        <li><b>Framing:</b> fill or fit, and frames per second (30 to start).</li>
+        <li><b>Output:</b> an H.264 MP4 at high quality (Look &gt; Output), with PNG stills of each frame if you want them.</li>
+      </ul>
+    </div>
+  </div>
+  <p class="note">Frames above are from the California Nebula video on the <a href="/">home page</a>.</p>
+</section>
+
+<!-- 07 -->
+<section class="hsec" id="edit-steps">
+  <p class="num">07</p>
+  <h2>Your edit, replayed</h2>
+  <p class="lede">The edit replay comes from snapshots your editing software saved after each step. Stack Timelapse makes sure they're still there when you want them.</p>
+  <div class="grid2">
+    <div class="box">
+      <h3>Keeping AstroWizard's steps</h3>
+      <p>AstroWizard saves every step as <code>&lt;image&gt;_AW&lt;n&gt;_&lt;step&gt;.fits</code> next to the image, but deletes those files when you open another image or close it, and they skip the Recycle Bin.</p>
+      <p>Keep Stack Timelapse open while you edit (minimised is fine). It watches your astrophotography folder, every subfolder at any depth, and keeps each step file the moment it's written, in an <b>AW steps kept</b> folder next to it. Each AstroWizard run gets its own folder. The kept file is a second name for the same file (a hard link), so it takes no extra disk space. The top bar shows <b>Keeping AW steps</b> and how many it kept.</p>
+    </div>
+    <div class="box">
+      <h3>Siril</h3>
+      <p><b>Settings &gt; Siril &gt; Install the step recorder in Siril</b> adds a small script to Siril's Scripts menu. Open your stack in Siril, run it and edit as usual: after every step (background extraction, colour calibration, deconvolution, a stretch, curves, saturation, StarNet…) it saves a snapshot with the step's name and settings into a <code>&lt;image&gt; steps</code> folder. Those replay exactly like AstroWizard steps.</p>
+      <p>No snapshots? When your final is a Siril FITS file, its history is read and the closing wipe names what you did, such as "Edited in Siril: Background extraction · Stretch (GHS) · Saturation".</p>
+    </div>
+  </div>
+  <h3>How steps are named</h3>
+  <p class="prose">The step's file name tells the app what it was. A few examples of what you'll see in the video:</p>
+  <div class="tbl-wrap">
+    <table class="tbl">
+      <thead><tr><th>In the video</th><th>Line under it</th><th>From steps such as</th></tr></thead>
+      <tbody>
+        <tr><td>Gradient removal</td><td>GraXpert background, or background flattened</td><td>GraXpert, ABE, DBE, background extraction</td></tr>
+        <tr><td>Colour calibration</td><td>star colours balanced</td><td>True colour, SPCC, PCC</td></tr>
+        <tr><td>Sharpening</td><td>BlurXTerminator, or fine detail sharpened</td><td>BlurXTerminator, deconvolution, sharpen</td></tr>
+        <tr><td>Noise reduction</td><td>NoiseXTerminator, or GraXpert denoise</td><td>NoiseXTerminator, GraXpert denoise</td></tr>
+        <tr><td>Stretch</td><td>linear data mapped to what the eye sees</td><td>stretch, GHS, MTF</td></tr>
+        <tr><td>Star removal</td><td>stars lifted off the nebula</td><td>StarNet, starless</td></tr>
+        <tr><td>Stars back</td><td>stars screened back on</td><td>screen, recombine</td></tr>
+        <tr><td>Tone curve</td><td>contrast curve on the nebula</td><td>curves</td></tr>
+        <tr><td>Colour &amp; detail, Saturation</td><td>saturation and local contrast</td><td>pop, saturation</td></tr>
+        <tr><td>Green removal, Palette, Background</td><td>SCNR, narrowband blend, sky darkened</td><td>SCNR, HOO / SHO, background darkening</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="grid2">
+    <div class="box"><h3>Left out by themselves</h3><ul><li>Star-only layers</li><li>Flips and rotations (the stack is turned to match your final instead)</li><li>The crop, which has its own scene</li><li>Edits you tried but that aren't in your final, like a palette you undid</li></ul></div>
+    <div class="box"><h3>Yours to change</h3><ul><li>Small tweaks are merged so no more than <b>Edit steps shown</b> appear (7 to start)</li><li>Tick or untick any step on the Steps page</li><li>Right-click a step &gt; <b>Rename…</b> for your own name and the line under it</li><li>Your final can be a different size from the steps; they're lined up by their stars</li></ul></div>
+  </div>
+</section>
+
+<!-- 08 -->
+<section class="hsec" id="update">
+  <p class="num">08</p>
+  <h2>Change it without starting over</h2>
+  <p class="lede"><b>Update last video</b> redraws a finished video in about 10 to 30 seconds, with no analysing and no full render. Each render keeps a copy without text, plus the text of every frame, and the update draws on top of it.</p>
+  <div class="split">
+    <div class="grid2" style="grid-template-columns:minmax(0,1fr)">
+      <div class="box"><h3>Update last video changes</h3><ul>
+        <li>Section lengths: hold first sub, stacking, hold full stack, crop, each edit step, title card</li>
+        <li>Text position and size: drag the text block or the noise graph on a frame of your video, mouse wheel to resize, double-click to put it back</li>
+        <li>Title, subtitle, gear line, handle and the final-image label</li>
+        <li>Title and text fonts (any font installed, or add a .ttf or .otf) and the three text colours</li>
+        <li>Edit step names</li>
+        <li>How long the sky labels stay, or taking them out</li>
+        <li>Where the panel video's info box sits</li>
+      </ul></div>
+      <div class="box"><h3>Needs Make video again</h3><ul>
+        <li>The look and stretch, and the crop</li>
+        <li>Which edit steps are shown</li>
+        <li>Turning the labels, card or atlas intro on, or moving them</li>
+        <li>Video orientation (this analyses again on the turned stack)</li>
+      </ul><p>Even then it's quicker than the first time: the atlas intro and stacking scene are reused when nothing in them changed, about 40 seconds instead of 2 minutes. That keeps about 0.8 GB per project.</p></div>
+    </div>
+    <figure class="shot"><img src="/assets/hiw/app-update.jpg" alt="Text position and size: a frame of the last video with its text block, and the star card in the preview" width="1440" height="900" loading="lazy"><figcaption>Text position and size, on a frame of your last video.</figcaption></figure>
+  </div>
+</section>
+
+<!-- 09 -->
+<section class="hsec" id="plate-solve">
+  <p class="num">09</p>
+  <h2>Plate solve and sky labels</h2>
+  <p class="lede">The plate solve works out exactly which piece of sky your picture shows, then names what's in it.</p>
+  <ol class="pipe">
+    <li><span class="k">01</span><div><h3>Where to look</h3><p>The pointing saved in the FITS header (RA, Dec, focal length and pixel size), or a name or coordinates typed in <b>Search near</b>: <code>M 78</code>, <code>NGC 2264</code>, <code>Crescent Nebula</code> or <code>06 41 00 +09 53 00</code>. Names come from the app's own list of 21,000 objects, so they work offline, with suggestions as you type.</p></div></li>
+    <li><span class="k">02</span><div><h3>Match the stars</h3><p>The picture's stars are matched to the Tycho-2 star catalogue around that spot. The answer is an exact sky position for every pixel, plus the scale and field of view.</p></div></li>
+    <li><span class="k">03</span><div><h3>Look up what's there</h3><p>From the CDS VizieR catalogues: Messier, NGC and IC objects with their common names, Sharpless, LBN and van den Bergh nebulae, Lynds and Barnard dark nebulae, planetary nebulae, PGC galaxies and HD stars down to the magnitude you choose (7 to start). Only the sky position is sent, once per target, and the result is saved with the project.</p></div></li>
+    <li><span class="k">04</span><div><h3>Label it</h3><p>Thin rings sized to each object, the name (famous ones in bold) with the catalogue number, type and magnitude under it, and the constellation in spaced capitals. The most interesting objects are listed first and 12 are ticked to start. Tick what you want, set the label size and colour; the labels use your title and text fonts.</p></div></li>
+  </ol>
+  <figure class="shot"><img src="/assets/hiw/app-labels.jpg" alt="The plate solve page: catalogue choices on the left and the Christmas Tree Cluster and Cone Nebula labelled on the right" width="1360" height="650" loading="lazy"><figcaption>Plate solve settings and the labelled Christmas Tree and Cone.</figcaption></figure>
+  <div class="grid2">
+    <div class="box"><h3>Save it</h3><p>Save the labelled picture at full size as PNG, JPEG (with a quality setting), TIFF or WebP, ready to post.</p></div>
+    <div class="box"><h3>Or put it in the video</h3><p>Show the labels during the full stack, the crop, an edit step or the title card, for as long as you like. The picture holds while they fade in, stay and fade out.</p></div>
+  </div>
+  <p class="note"><b style="color:var(--muted)">Any picture:</b> Start &gt; Plate solve labels any JPEG, PNG, TIFF or FITS image, with no project, subs or analysing needed.</p>
+</section>
+
+<!-- 10 -->
+<section class="hsec" id="star-card">
+  <p class="num">10</p>
+  <h2>The star card</h2>
+  <p class="lede">A card of your session for sharing: your picture behind glass tiles with the title, integration, nights, exposure, scale, field, equipment, process and Bortle class.</p>
+  <div class="split">
+    <div class="grid2" style="grid-template-columns:minmax(0,1fr)">
+      <div class="box"><h3>Fills in by itself</h3><ul>
+        <li><b>From your subs:</b> integration per filter, subs × exposure, nights and their dates, mosaic panels or sensor temperature, exposure and gain</li>
+        <li><b>From the plate solve:</b> image scale and field of view</li>
+        <li><b>From Settings:</b> your telescope or smart scope, mount and filters, Bortle class and location</li>
+        <li><b>From your edit steps:</b> the tools you used, like GraXpert, BlurXTerminator or NoiseXTerminator</li>
+      </ul><p>A rig card works out the scale and field from the focal length and pixel size when the files don't say.</p></div>
+      <div class="box"><h3>Yours to arrange</h3><ul>
+        <li><b>Layouts:</b> Blank, DWARF, Seestar, My smart telescope, Dedicated rig</li>
+        <li><b>Tiles:</b> Title, Group, Number, List, Meter (a value with a bar, like Bortle 1–9) and Text</li>
+        <li>Drag to move, drag an edge to resize; tiles snap to each other (hold Alt to place freely); right-click to duplicate, reorder or delete; Ctrl+Z and Ctrl+Y undo and redo</li>
+        <li>Your equipment rows are remembered for every new card of that layout</li>
+      </ul></div>
+    </div>
+    <figure class="shot"><img src="/assets/hiw/app-card.jpg" alt="Basic step 4: the DWARF star card layout filled in from the project" width="1440" height="900" loading="lazy"><figcaption>Basic, step 4 of 5: the DWARF layout, filled in from the analysed subs.</figcaption></figure>
+  </div>
+  <div class="grid3">
+    <div class="box"><h3>Sizes</h3><p>4:5 portrait (1080 × 1350), square, 9:16 story, 16:9 wide and 2:3 print.</p></div>
+    <div class="box"><h3>Background</h3><p>Your final image, the stack, any picture or plain, with blur and darkness sliders and your own fonts.</p></div>
+    <div class="box"><h3>Out</h3><p>Save as PNG, JPEG, TIFF or WebP, or show it in the video. Start &gt; Star card makes one for any picture, or from a stacked FITS.</p></div>
+  </div>
+</section>
+
+<!-- 11 -->
+<section class="hsec" id="atlas">
+  <p class="num">11</p>
+  <h2>The Atlas and the atlas intro</h2>
+  <p class="lede">A planetarium for planning, built in, and the source of the sky search that can open your video.</p>
+  <figure class="shot"><img src="/assets/hiw/atlas-frame.jpg" alt="The Atlas: a 2 by 2 mosaic frame over the Heart and Soul nebulae on real survey photos" width="1260" height="900" loading="lazy"><figcaption>Framing a 2 × 2 mosaic of the Heart and Soul nebulae.</figcaption></figure>
+  <div class="grid3">
+    <div class="box"><h3>Real sky photos</h3><p>The Mellinger colour survey for wide views and DSS2 colour close up, kept on disk once downloaded. Satellite trails and the reflection ghosts of bright stars on the old survey plates are cleaned out. Offline, a drawn sky stands in.</p></div>
+    <div class="box"><h3>Find anything</h3><p>21,000 objects by any name: Messier, NGC, IC, Caldwell, Sharpless, LBN, LDN, van den Bergh, Barnard, star names and numbers, and nicknames like Pacman or Monkey Head. Suggestions drop down as you type.</p></div>
+    <div class="box"><h3>Target panel</h3><p>Type, size and constellation, RA and Dec, height now and highest tonight, dark hours above 15°, the best window, a suggested filter (dual-band for emission nebulae, broadband for galaxies and clusters), and the Moon's distance and phase, with a chart of the night.</p></div>
+    <div class="box"><h3>Frame it</h3><p>Your telescope's field from Settings &gt; Equipment, turned to your camera's angle, or a mosaic of any size with overlap. Right-click the sky for Frame here.</p></div>
+    <div class="box"><h3>Time</h3><p>The sky turns in real time. The slider along the bottom moves it up to 12 hours either way, and a date box jumps to another night. Now brings it back.</p></div>
+    <div class="box"><h3>Your own horizon</h3><p>Load a 360° photo of where you image (a Stellarium landscape) to see when targets drop behind trees or the roof. Dark hours and the best window then count only clear sky.</p></div>
+  </div>
+  <div class="box">
+    <h3>The atlas intro in your video</h3>
+    <ul>
+      <li><b>Search:</b> Easy, Medium or Hard swings past the target once, twice or three times before it locks on.</li>
+      <li><b>Hold on target:</b> 0 to 10 seconds (2 to start). <b>Travel speed:</b> Slow, Normal or Fast.</li>
+      <li><b>Your text:</b> the Searching and Found words and the subtitle. Left blank, the subtitle is the target's real name from the plate solve, like "Lion Nebula · Sh2-132".</li>
+      <li><b>Length:</b> about 10 to 27 seconds depending on these, 15 with the starting settings. It needs a plate solve, and the survey photos need the internet.</li>
+      <li><b>Private by default:</b> your latitude and longitude never appear unless you switch on Show my coordinates, and the date and time can be hidden too.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 12 -->
+<section class="hsec" id="projects">
+  <p class="num">12</p>
+  <h2>Projects, settings and privacy</h2>
+  <div class="grid2">
+    <div class="box"><h3>Projects</h3><p>Every target is a project, saved by itself after Analyse and after every video: the analysed stack, all your settings and the copy Update last video works on. <b>Open…</b> lists them with a picture, subs, hours and date, and reopens one in about a second. <b>Save as…</b> keeps a second version, say to try another look. Each takes about 115 MB, plus the last render. Make video reads the raw subs again, so leave them where they were; the replay and Update last video work without them.</p></div>
+    <div class="box"><h3>Settings</h3><ul>
+      <li><b>Equipment:</b> your smart telescope (DWARFLAB, ZWO Seestar, Vaonis, Unistellar, Celestron Origin or other) or dedicated rig: telescope, reducer, camera, mount, guiding and filters</li>
+      <li><b>Sky &amp; place:</b> latitude and longitude, or type a town</li>
+      <li><b>Bortle:</b> your sky's class, location and SQM reading</li>
+      <li><b>Start screen</b>, <b>Siril</b> and <b>About</b></li>
+    </ul></div>
+    <div class="box"><h3>Updates</h3><p>The app checks for a new version when it starts and every 6 hours. A slim bar shows it with What's new. On Windows, <b>Update now</b> downloads it, checks it and restarts into it, saving your project first. On a Mac, Download opens the page to get it.</p></div>
+    <div class="box"><h3>Privacy</h3><p>No account and nothing of yours is uploaded. The plate solve sends only a sky position. Your coordinates are never shown, in the app or in a video, unless you switch them on. Typing a town in Sky &amp; place looks it up with OpenStreetMap.</p></div>
+  </div>
+</section>
+
+<!-- 13 -->
+<section class="hsec" id="features">
+  <p class="num">13</p>
+  <h2>Every feature</h2>
+  <div class="featcols">
+    <section><h3>Inputs and stacking</h3><ul>
+      <li>Fill from target folder, or drop a folder on the window</li>
+      <li>FITS subs, colour or mono, and Siril sequences</li>
+      <li>Master darks matched by sensor temperature</li>
+      <li>Receipts: only the subs your stack kept</li>
+      <li>Stack 2 for a second filter</li>
+      <li>Mosaics fill in panel by panel</li>
+      <li>Quick tries with an evenly spread subset</li>
+      <li>Turn the whole video for phones</li>
+      <li>Outlier rejection in the final pass</li>
+    </ul></section>
+    <section><h3>Video</h3><ul>
+      <li>Story and panel styles</li>
+      <li>Tiles or frame stacking scene</li>
+      <li>Crop scene into your framing</li>
+      <li>Edit replay with wipes, histograms and the real tone curve</li>
+      <li>Final touches and title card</li>
+      <li>9:16, 16:9, 4:5, 1:1 or source, up to 2160</li>
+      <li>Atlas intro, sky labels and star card</li>
+      <li>Update last video in seconds</li>
+      <li>Never overwrites without asking</li>
+    </ul></section>
+    <section><h3>Text and look</h3><ul>
+      <li>Title, subtitle, gear line, handle, final label</li>
+      <li>Any installed font, or add your own</li>
+      <li>Three text colours</li>
+      <li>Drag and resize text and graph on a real frame</li>
+      <li>Rename edit steps</li>
+      <li>Move the panel info box</li>
+    </ul></section>
+    <section><h3>Plate solve</h3><ul>
+      <li>Tycho-2 star match</li>
+      <li>Messier, NGC, IC, Sharpless, LBN, vdB, LDN, Barnard, PN, PGC, HD</li>
+      <li>21,000 names, offline</li>
+      <li>Labelled picture as PNG, JPEG, TIFF or WebP</li>
+      <li>Any picture, no project needed</li>
+    </ul></section>
+    <section><h3>Star card</h3><ul>
+      <li>Five layouts, six tile types</li>
+      <li>Fills in from subs, plate solve and settings</li>
+      <li>Snapping, undo and redo</li>
+      <li>Five sizes, four file types</li>
+      <li>Anywhere in the video</li>
+    </ul></section>
+    <section><h3>Atlas</h3><ul>
+      <li>Real survey photos, cleaned</li>
+      <li>Search with suggestions</li>
+      <li>Target panel with night chart</li>
+      <li>Frame and mosaic your field</li>
+      <li>Real-time sky and time slider</li>
+      <li>Your own horizon</li>
+      <li>Star brightness slider so faint nebulae show</li>
+      <li>Drawn on your graphics card</li>
+    </ul></section>
+    <section><h3>The app</h3><ul>
+      <li>Basic and Advanced</li>
+      <li>Start screen and recent projects</li>
+      <li>Sample project to learn on</li>
+      <li>Projects saved by themselves</li>
+      <li>Keeps AstroWizard's step files</li>
+      <li>? help on every page</li>
+      <li>Update banner and Update now</li>
+      <li>Windows 10 and 11, macOS 14 and newer</li>
+    </ul></section>
+  </div>
+</section>
+
+<!-- 14 -->
+<section class="hsec" id="faq">
+  <p class="num">14</p>
+  <h2>Questions</h2>
+  <div class="faq">
+    <details><summary>Does it stack or edit my final picture?</summary><p>No. It replays your work. Its own stack is only for the build-up, and the video ends on your own final image, untouched.</p></details>
+    <details><summary>Do I need Stacking Wizard and AstroWizard?</summary><p>They're what it was built around, but no. A Siril working folder works for the stacking and Siril's step recorder for the edit. With no stack at all, a single panel is lined up on one of its own subs, and with no edit steps the video goes straight from the stack to your final image.</p></details>
+    <details><summary>Which telescopes does it work with?</summary><p>Anything that saves FITS subs. DWARF and Seestar have their own star card layouts, and their files say where they pointed, which the plate solve uses. For other gear, type the target's name in Search near.</p></details>
+    <details><summary>Mosaics, mono and two filters?</summary><p>Mosaic panels fill in by themselves; the tiles scene shows them best. Mono stacks and steps work, such as a Siril Ha stack. A target shot through two filters and combined in your edit uses Stack 2, so both sets of subs build up and count on the card.</p></details>
+    <details><summary>Does it change or move my files?</summary><p>No. It reads your subs, stack and final image. It writes only its projects, your videos and saved pictures, and the kept AstroWizard steps, which are hard links that take no extra space.</p></details>
+    <details><summary>Does it need the internet?</summary><p>Only for the plate solve (once per target), the Atlas's sky photos (kept once downloaded), the sample project and the update check. Analysing and making videos work offline; the atlas intro then uses the drawn sky.</p></details>
+    <details><summary>Windows or Mac?</summary><p>Both: Windows 10 or 11, and macOS 14 or newer on Apple Silicon or Intel. Update now is Windows only; on a Mac, the update bar opens the download page. <a href="/download/">Downloads</a>.</p></details>
+  </div>
+</section>
+
+  </div>
+</div>
+
+<!-- 15 -->
+<section class="nwband nw-how" id="nightwindow" aria-labelledby="nwh-title">
+  <svg class="nw-limb" viewBox="0 0 1440 140" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="nwlimb" x1="0" x2="1"><stop offset="0" stop-color="#38bdf8" stop-opacity="0"/><stop offset=".5" stop-color="#38bdf8"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></linearGradient></defs><path d="M0 140 Q720 -10 1440 140 Z" fill="#05070d"/><path d="M0 140 Q720 -10 1440 140" fill="none" stroke="url(#nwlimb)" stroke-width="2"/></svg>
+  <div class="wrap nw-inner">
+    <p class="nw-tag" style="margin:0">15 · ALSO</p>
+    <h2 id="nwh-title" class="nw-word">HOW NIGHT<span>WINDOW</span> WORKS</h2>
+    <p class="nw-lede">Pick any place and NightWindow fetches the forecast for that spot, then works out darkness, the Moon and the planets on your own computer. It refreshes every 15 minutes while it's open.</p>
+    <div class="nw-dl">
+      <div class="nw-box"><h3>WHERE THE DATA COMES FROM</h3><ul>
+        <li><b>Clouds, seeing and transparency:</b> Environment Canada's RDPS model and astronomy forecast across North America, the UK and Ireland. Elsewhere, Open-Meteo clouds and 7Timer! seeing and transparency.</li>
+        <li><b>Temperature, humidity, wind and rain:</b> Open-Meteo.</li>
+        <li><b>Smoke and haze:</b> the CAMS aerosol forecast.</li>
+        <li><b>Kp index:</b> NOAA SWPC, observed and the 3-day forecast.</li>
+        <li><b>Sun, Moon and planets:</b> worked out on your PC.</li>
+      </ul></div>
+      <div class="nw-box"><h3>HOW IT SCORES A NIGHT</h3><ul>
+        <li>The <b>imaging score</b> (0–100) is NightWindow's own blend: cloud cover counts most, then seeing and transparency, with penalties for high humidity, smoke or haze, and likely rain.</li>
+        <li>Tonight's <b>night score</b> is that score averaged over astronomical darkness.</li>
+        <li>The verdict comes from the longest clear, dark window: <b>Go</b> for 3 hours or more, <b>Maybe</b> for 1 to 3, <b>Patchy</b> for broken cloud, <b>No</b> when it's clouded out.</li>
+      </ul></div>
+    </div>
+    <p class="nw-lede"><a href="/#nightwindow">See NightWindow</a> · <a href="/download/#nightwindow">Download it</a></p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <a class="brand" href="/"><svg width="24" height="24" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="10" fill="none" stroke="#ff7a59" stroke-width="1.6"/><circle cx="16" cy="16" r="2.6" fill="#eceef6"/></svg><span>Cosmic Nightscapes</span></a>
+      <p style="margin-top:12px">Astrophotography and the apps I make for it. Questions, ideas or a video you made? Find me on Instagram.</p>
+      <div class="foot-links">
+        <a href="https://www.instagram.com/cosmic.nightscapes/">Instagram @Cosmic.Nightscapes</a>
+        <a href="https://github.com/Cosmic-Nightscapes">GitHub</a>
+        <a href="/">Home</a>
+        <a href="/download/">Downloads</a>
+      </div>
+    </div>
+    <p class="credits">The Atlas and atlas intro use the <a href="https://codeberg.org/astronexus/hyg">HYG database</a> (CC BY-SA 4.0), <a href="https://github.com/mattiaverga/OpenNGC">OpenNGC</a> (CC BY-SA 4.0), <a href="https://github.com/ofrohn/d3-celestial">d3-celestial</a> (BSD 3-Clause), and DSS2 and Mellinger sky surveys through CDS HiPS. Plate solving uses Tycho-2 and catalogues from CDS VizieR. NightWindow uses Environment and Climate Change Canada, Open-Meteo, 7Timer! and NOAA SWPC data.<br><br>&copy; <span id="yr">2026</span> Cosmic Nightscapes</p>
+  </div>
+</footer>
+
+<script>
+{
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  // On this page: closed by default on narrow screens, and the current section is marked
+  const toc = document.getElementById('toc');
+  const narrow = window.matchMedia('(max-width: 1100px)');
+  const setOpen = () => { toc.open = !narrow.matches; };
+  setOpen();
+  if (narrow.addEventListener) narrow.addEventListener('change', setOpen);
+  toc.querySelector('summary').addEventListener('click', e => { if (!narrow.matches) e.preventDefault(); });
+  toc.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { if (narrow.matches) toc.open = false; }));
+  const links = new Map([...toc.querySelectorAll('a')].map(a => [a.getAttribute('href').slice(1), a]));
+  if ('IntersectionObserver' in window) {
+    const seen = new Map();
+    const io = new IntersectionObserver(es => {
+      es.forEach(e => seen.set(e.target.id, e.isIntersecting ? e.boundingClientRect.top : null));
+      let best = null, top = Infinity;
+      seen.forEach((t, id) => { if (t !== null && t < top) { top = t; best = id; } });
+      if (best) links.forEach((a, id) => a.classList.toggle('on', id === best));
+    }, { rootMargin: '-80px 0px -55% 0px' });
+    links.forEach((a, id) => { const s = document.getElementById(id); if (s) io.observe(s); });
+  }
+}
+</script>
+</body>
+</html>
