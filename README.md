@@ -3,6 +3,10 @@
 Website for the Cosmic Nightscapes astrophotography apps: Stack Timelapse and NightWindow.
 Served by GitHub Pages at https://cosmicnightscapes.com.
 
+- `index.html`: the home page, information about both apps (no download buttons).
+- `download/index.html`: the Downloads page at /download/, for both apps.
+- `assets/site.css`: styles shared by both pages.
+
 The download buttons use each app's `releases/latest/download/<file>` links and read the
 version and release notes from the GitHub API, so the site follows every new release
 without edits. Keep the release file names the same:
