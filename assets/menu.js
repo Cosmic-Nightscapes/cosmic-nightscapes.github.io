@@ -14,3 +14,24 @@
     open.querySelector('summary').focus();
   });
 })();
+
+// Click a screenshot to see it full size; click again, or press Escape, to close it.
+(() => {
+  const sel = '.shot img, .wide img, .frames img, .strip img';
+  const box = document.createElement('div');
+  box.className = 'zoom';
+  box.hidden = true;
+  box.setAttribute('role', 'dialog');
+  box.setAttribute('aria-label', 'Picture, full size');
+  box.innerHTML = '<img alt="">';
+  document.body.appendChild(box);
+  const big = box.querySelector('img');
+  const close = () => { box.hidden = true; document.body.classList.remove('zoomed'); };
+  document.addEventListener('click', e => {
+    const img = e.target.closest(sel);
+    if (img && box.hidden) { big.src = img.currentSrc || img.src; big.alt = img.alt; box.hidden = false; document.body.classList.add('zoomed'); return; }
+    if (!box.hidden) close();
+  });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !box.hidden) close(); });
+  document.querySelectorAll(sel).forEach(i => i.classList.add('zoomable'));
+})();

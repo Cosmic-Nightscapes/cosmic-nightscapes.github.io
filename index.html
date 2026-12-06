@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=4">
+<link rel="stylesheet" href="/assets/site.css?v=5">
 <script src="/assets/menu.js" defer></script>
 <script data-goatcounter="https://cosmicnightscapes.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script>/* old links to the download section now go to the Downloads page */ if (/^#(download|first-start|news)$/.test(location.hash)) location.replace('/download/' + (location.hash === '#download' ? '' : location.hash));</script>
@@ -31,6 +31,7 @@
           <a class="sm-st" href="#stack-timelapse" aria-current="page"><b aria-hidden="true"></b><span>Stack Timelapse<small>Your stack building up, as a video</small></span></a>
           <a class="sm-nw" href="#nightwindow"><b aria-hidden="true"></b><span>NightWindow<small>Is tonight worth setting up?</small></span></a>
           <a class="sm-hiw" href="/how-it-works/"><b aria-hidden="true"></b><span>How it works<small>Every step and setting, explained</small></span></a>
+          <a class="sm-up" href="/updates/"><b aria-hidden="true"></b><span>Update history<small>Every version, what changed</small></span></a>
           <a class="sm-dl" href="/download/"><b aria-hidden="true"></b><span>Downloads<small>Both apps, free, with release notes</small></span></a>
           <a class="sm-ig" href="https://www.instagram.com/cosmic.nightscapes/"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>Instagram<small>@Cosmic.Nightscapes</small></span></a>
         </div>
@@ -40,6 +41,7 @@
     <nav aria-label="Main">
       <a class="opt dot-st" href="#stack-timelapse">Stack Timelapse</a>
       <a class="opt dot-nw" href="#nightwindow">NightWindow</a>
+      <a class="opt nav-up" href="/updates/">Update history</a>
       <a class="opt nav-hiw" href="/how-it-works/">How it works</a>
       <a class="nav-dl" href="/download/">Download</a>
       <a class="ig" href="https://www.instagram.com/cosmic.nightscapes/" aria-label="Instagram @Cosmic.Nightscapes"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
@@ -77,6 +79,63 @@
       <div class="step"><img src="assets/steps/step5.jpg" alt="Final image with sky labels for nebulae and stars" loading="lazy" width="640" height="640"><span class="n">5</span><h3>Labels the sky</h3><p>Plate solving names the nebulae, clusters and stars in your frame, as rings and labels you choose.</p></div>
     </div>
     <p class="more"><a href="/how-it-works/">How it all works, step by step<span aria-hidden="true"> &rarr;</span></a></p>
+  </div>
+</section>
+
+<section class="band" id="new" style="padding-top:0">
+  <div class="wrap">
+    <div class="head-row">
+      <h2>New in 1.24</h2>
+      <p class="lede">A friendlier look, a 3D finale, a page that spots your worst subs, and more kinds of picture. <a href="/updates/">Every version, in full</a>.</p>
+    </div>
+    <div class="feat">
+      <article class="card panel wide">
+        <div style="display:grid;gap:14px">
+          <h3>A look that guides you</h3>
+          <p>The look of the start screen now runs through the whole app: a clear trail of steps, a big Next button, and picture cards you switch on or off with one click. Choose which panels each page shows with the pencil beside its title, or go back to the classic look in Settings.</p>
+          <ul class="ticks">
+            <li><b>Inputs</b> shows what it found, each file with a tick</li>
+            <li><b>Order in the video:</b> arrows move each part earlier or later</li>
+            <li><b>Advanced</b> now runs top to bottom, 1 to 10</li>
+          </ul>
+        </div>
+        <img src="assets/hiw/new-inputs.jpg" alt="Stack Timelapse Inputs page: four picture cards for what the video includes, and each file found with a tick" loading="lazy" width="1440" height="900">
+      </article>
+      <article class="card panel wide">
+        <div style="display:grid;gap:14px">
+          <h3>3D finale</h3>
+          <p>Your final picture floats in 3D. The stars are cut out of your picture one by one, each with its own distance, and the camera flies in: drift, fly through the stars, or go deeper into the nebula itself. Only what you photographed, never anything made up.</p>
+          <ul class="ticks">
+            <li><b>Six camera moves</b> and an end frame you draw</li>
+            <li><b>Preview in seconds,</b> then one click to make it</li>
+            <li><b>Saved as a project,</b> so you can come back to it</li>
+          </ul>
+        </div>
+        <img src="assets/hiw/new-finale-move.jpg" alt="The 3D finale page with four move cards and a live preview of a red nebula" loading="lazy" width="1440" height="900">
+      </article>
+      <article class="card panel wide">
+        <div style="display:grid;gap:14px">
+          <h3>Find your worst subs</h3>
+          <p>The Quality page measures every sub and asks the question for you: "23 subs look rough. Leave them out?" Click a sub to see it large with its stars ringed, then leave the flagged ones out, or move them to a folder. Nothing is deleted, and Undo puts it all back.</p>
+        </div>
+        <img src="assets/hiw/new-quality.jpg" alt="The Quality page: a star size graph through the night and a table of subs with the blurry ones flagged" loading="lazy" width="1440" height="900">
+      </article>
+      <article class="card panel">
+        <h3>More than a smart telescope</h3>
+        <ul class="ticks">
+          <li><b>Planet, Moon and Sun videos</b> from a SER or AVI capture</li>
+          <li><b>Comet mode</b> stacks on the comet while the stars trail</li>
+          <li><b>Camera RAW and XISF</b> from DSLRs, mirrorless, PixInsight and NINA</li>
+          <li><b>Works offline,</b> and solves pictures with no pointing in their files</li>
+        </ul>
+      </article>
+      <article class="card panel">
+        <h3>In your language</h3>
+        <p>The app asks at the first start. English, French, German, Italian, Portuguese, Spanish, Japanese, Chinese, Korean, Russian, Polish and Dutch.</p>
+        <p class="fine" style="margin-top:2px">The translations are AI-made and still need a native speaker's eye, so tell me about any wrong word with Feedback in the app.</p>
+        <a class="btn btn-ghost" href="/updates/" style="justify-self:start;margin-top:6px">See the update history &rarr;</a>
+      </article>
+    </div>
   </div>
 </section>
 
@@ -170,6 +229,7 @@
         <a href="https://github.com/Cosmic-Nightscapes">GitHub</a>
         <a href="/how-it-works/">How it works</a>
         <a href="/download/">Downloads</a>
+        <a href="/updates/">Update history</a>
       </div>
     </div>
     <p class="credits">The Atlas and atlas intro use the <a href="https://codeberg.org/astronexus/hyg">HYG database</a> (CC BY-SA 4.0), <a href="https://github.com/mattiaverga/OpenNGC">OpenNGC</a> (CC BY-SA 4.0), <a href="https://github.com/ofrohn/d3-celestial">d3-celestial</a> (BSD 3-Clause), and DSS2 and Mellinger sky surveys through CDS HiPS. NightWindow uses Environment and Climate Change Canada, Open-Meteo, 7Timer! and NOAA SWPC data. Visits and download clicks are counted with <a href="https://www.goatcounter.com/">GoatCounter</a>, with no cookies and nothing that identifies you.<br><br>&copy; <span id="yr">2026</span> Cosmic Nightscapes</p>

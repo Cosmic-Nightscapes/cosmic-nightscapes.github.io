@@ -16,11 +16,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=4">
+<link rel="stylesheet" href="/assets/site.css?v=5">
 <script src="/assets/menu.js" defer></script>
 <script data-goatcounter="https://cosmicnightscapes.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
-<body>
+<body class="full">
 <header>
   <div class="wrap">
     <div class="brand">
@@ -30,6 +30,7 @@
           <a class="sm-st" href="/#stack-timelapse"><b aria-hidden="true"></b><span>Stack Timelapse<small>Your stack building up, as a video</small></span></a>
           <a class="sm-nw" href="/#nightwindow"><b aria-hidden="true"></b><span>NightWindow<small>Is tonight worth setting up?</small></span></a>
           <a class="sm-hiw" href="/how-it-works/" aria-current="page"><b aria-hidden="true"></b><span>How it works<small>Every step and setting, explained</small></span></a>
+          <a class="sm-up" href="/updates/"><b aria-hidden="true"></b><span>Update history<small>Every version, what changed</small></span></a>
           <a class="sm-dl" href="/download/"><b aria-hidden="true"></b><span>Downloads<small>Both apps, free, with release notes</small></span></a>
           <a class="sm-ig" href="https://www.instagram.com/cosmic.nightscapes/"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>Instagram<small>@Cosmic.Nightscapes</small></span></a>
         </div>
@@ -39,6 +40,7 @@
     <nav aria-label="Main">
       <a class="opt dot-st" href="/#stack-timelapse">Stack Timelapse</a>
       <a class="opt dot-nw" href="/#nightwindow">NightWindow</a>
+      <a class="opt nav-up" href="/updates/">Update history</a>
       <a class="opt nav-hiw" href="/how-it-works/" aria-current="page">How it works</a>
       <a class="nav-dl" href="/download/">Download</a>
       <a class="ig" href="https://www.instagram.com/cosmic.nightscapes/" aria-label="Instagram @Cosmic.Nightscapes"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
@@ -84,16 +86,18 @@
       <li><a href="#plate-solve"><i>09</i>Plate solve and sky labels</a></li>
       <li><a href="#star-card"><i>10</i>The star card</a></li>
       <li><a href="#atlas"><i>11</i>The Atlas</a></li>
+      <li><a href="#finale"><i>12</i>The 3D finale</a></li>
+      <li><a href="#more"><i>13</i>More than a DWARF or Seestar</a></li>
     </ol>
     <p class="toc-g">Reference</p>
     <ol>
-      <li><a href="#projects"><i>12</i>Projects, settings and privacy</a></li>
-      <li><a href="#features"><i>13</i>Every feature</a></li>
-      <li><a href="#faq"><i>14</i>Questions</a></li>
+      <li><a href="#projects"><i>14</i>Projects, settings and privacy</a></li>
+      <li><a href="#features"><i>15</i>Every feature</a></li>
+      <li><a href="#faq"><i>16</i>Questions</a></li>
     </ol>
     <p class="toc-g">Also</p>
     <ol>
-      <li><a href="#nightwindow"><i>15</i>How NightWindow works</a></li>
+      <li><a href="#nightwindow"><i>17</i>How NightWindow works</a></li>
     </ol>
   </nav>
 
@@ -180,9 +184,18 @@
     </div>
     <div class="box">
       <h3>Advanced</h3>
-      <p>The full window. An icon menu of pages on the left (<b>Inputs, Steps, Text, Video, Look, Labels, Star card</b>), the preview with its play bar on the right, and the action bar along the bottom: <b>1 Analyse subs</b>, <b>2 Make video</b>, <b>Update last video</b>, and <b>Details</b> for the full log of what the app is doing.</p>
+      <p>The full window. A menu of pages on the left, numbered in the order you work: <b>1 Inputs, 2 Labels, 3 Steps, 4 Analyse subs, 5 Quality, 6 Video, 7 Text, 8 Look, 9 Star card, 10 Make video</b>. You can still jump around, and Ctrl+1 to Ctrl+9 and Ctrl+0 go to pages 1 to 10. Analyse subs and Make video are pages of their own with their progress under the button. The buttons in the bottom bar (<b>Analyse subs</b>, <b>Quick preview</b>, <b>Make video</b>, <b>Update last video</b>) are always there, and <b>Details</b> opens the full log.</p>
       <p>Every page has a round <b>?</b> next to its title that opens the guide for that page, and every setting has a tip when you hover it.</p>
     </div>
+  </div>
+  <div class="box looks">
+    <h3>The guided look <span class="tag">New in 1.24</span></h3>
+    <p>Every page now looks like the start screen: a big headline that says what the page is for, a clear trail of steps across the top, a big <b>Next</b> button at the bottom named after the page it opens (with a matching <b>Back</b>), solid panels with round icon badges, and <b>picture cards</b> you switch on or off with one click, such as the extras on Inputs and the effects on the 3D finale. Panels fold up when you click their heading, and the app remembers which ones you folded.</p>
+    <ul>
+      <li><b>Settings &gt; Appearance</b> switches between <b>Guided</b> and <b>Classic</b>, the look the app has always had. Your settings and projects are the same in both.</li>
+      <li><b>Customize</b> (the pencil next to every page title) chooses which panels a page shows, in what order and how tight. <b>Columns</b> puts the panels of a page side by side.</li>
+      <li><b>Inputs</b> has two columns with every file on its own row (<b>Found</b>, <b>Change</b> or <b>Not set</b>). In the guided look the preview steps aside there, and Analyse subs, Quick preview, Update last video and Make video sit in the bottom bar.</li>
+    </ul>
   </div>
   <div class="split">
     <div class="prose">
@@ -209,6 +222,7 @@
           <li><b>Stack 2:</b> a second stack of the same target through another filter.</li>
           <li><b>Subs to use:</b> 0 for all, or a number such as 60 for a quick try, spread evenly through the session.</li>
           <li><b>Video orientation:</b> As shot, Turned left 90°, Turned right 90° or Upside down. Turned 90° makes a landscape picture fill a phone screen, and everything turns together.</li>
+          <li><b>Order in the video:</b> the atlas intro, the edit timelapse, the plate solve and the star card each have arrows. Click them to play a card earlier or later: the edit timelapse is the main part, cards to its left play before it and cards to its right play after it.</li>
           <li><b>Extras in your video:</b> include the plate solve (sky labels), the star card and the atlas animation, and whether to return to the final image after the card.</li>
         </ul>
       </div>
@@ -216,7 +230,7 @@
     <li class="optional">
       <div class="body">
         <h3>Plate solve <span class="when">Optional · before Analyse</span></h3>
-        <p>Press <b>Plate solve this picture</b> on your final image, then tick the labels you want and pick when they show. Doing it before Analyse means the sky labels and the atlas intro are in your very first video. Forgot? Make video plate solves the stack by itself when it needs to. It needs the internet once per target.</p>
+        <p>Press <b>Plate solve this picture</b> on your final image, then tick the labels you want and pick when they show. Doing it before Analyse means the sky labels and the atlas intro are in your very first video. Forgot? Make video plate solves the stack by itself when it needs to. It works offline too: a star pack comes with the app, and pictures whose files don't say where the telescope pointed (DSLRs, many astro cameras) are solved blind from their star patterns.</p>
       </div>
     </li>
     <li>
@@ -238,7 +252,7 @@
       </div>
     </li>
   </ol>
-  <figure class="shot"><img src="/assets/hiw/app-inputs.jpg" alt="Basic mode, step 1 of 5: the Inputs page with the files it found and the Extras in your video switches" width="1440" height="900" loading="lazy"><figcaption>Basic, step 1 of 5: Inputs, with the extras switched on.</figcaption></figure>
+  <figure class="shot"><img src="/assets/hiw/app-inputs.jpg" alt="Basic mode, step 1 of 5: Here\'s what we found, with the picture cards for what the video includes and the files it found, each with a Found tick" width="1440" height="900" loading="lazy"><figcaption>Basic, step 1 of 5: Inputs in the guided look, with the extras as picture cards.</figcaption></figure>
   <p class="acc-end"><button type="button" class="acc-close">Close The five steps</button></p>
   </div>
 </details>
@@ -272,6 +286,14 @@
   <div class="prose">
     <h3>The second pass, in Make video</h3>
     <p>Make video stacks the subs again, this time with <b>outlier rejection</b>: a pixel more than 3 sigma from the first pass's average is left out (Look &gt; Outlier rejection), so satellites, aircraft and hot pixels don't flash into the build-up. Then one gentle, linked stretch, measured inside your final framing with a dark neutral background, colours every frame, so the stack looks the same from the first sub to the last.</p>
+  </div>
+  <div class="split">
+    <div class="prose">
+      <h3>Sub quality <span class="tag">New in 1.24</span></h3>
+      <p>Analyse also measures every sub: star size, roundness, how many stars it found and how bright the sky is. The <b>Quality</b> page lists each sub with a mini picture, marks the ones that look worse than the rest of the night in red (clouds, blur, wind, satellite trails) and starts with a plain question: <i>23 subs look rough. Leave them out?</i></p>
+      <p>Click a sub to see it large and stretched, with the stars it found ringed. Leave out the flagged ones in one click, or <b>Move flagged subs to a folder</b> to keep them out of later stacking. It asks first, never deletes, and <b>Undo last move</b> puts every file back. The star count is a true count, and hot pixels are not mistaken for stars.</p>
+    </div>
+    <figure class="shot"><img src="/assets/hiw/new-quality.jpg" alt="The Quality page: 23 subs look rough, with a star size graph through the night and a table of subs with the flagged ones in coral" width="1440" height="900" loading="lazy"><figcaption>Quality: the flagged subs stand out, and you choose what to do with them.</figcaption></figure>
   </div>
   <p class="acc-end"><button type="button" class="acc-close">Close Inside Analyse</button></p>
   </div>
@@ -397,6 +419,10 @@
         <li><b>Output:</b> an H.264 MP4 at high quality (Look &gt; Output), with PNG stills of each frame if you want them.</li>
       </ul>
     </div>
+  </div>
+  <div class="grid2">
+    <div class="box"><h3>Order in the video <span class="tag">New in 1.24</span></h3><p>The atlas intro, the edit timelapse, the plate solve and the star card each have arrows on the Inputs page: click them to play a card earlier or later. The edit timelapse is the main part; cards left of it play before it and cards right of it after it.</p></div>
+    <div class="box"><h3>Made for, queue and saved styles</h3><p>Pick Instagram Reel, post, Story, TikTok, YouTube or the web and the size, shape and extra files are set for it. Save your look as a style, keep each video's settings, or queue several versions and make them all in one go. Quick preview (F7) draws a 10-second 720p draft in well under a minute.</p></div>
   </div>
   <p class="note">Frames above are from the California Nebula video on the <a href="/">home page</a>.</p>
   <p class="acc-end"><button type="button" class="acc-close">Close Inside Make video</button></p>
@@ -549,12 +575,58 @@
   <p class="acc-end"><button type="button" class="acc-close">Close The Atlas</button></p>
   </div>
 </details>
+<details class="acc" id="finale">
+  <summary><span class="acc-n">12</span><span class="acc-h"><h2>The 3D finale</h2><span class="acc-s">Your final picture floats in 3D, with real stars flying past.</span></span><span class="acc-i" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+  <div class="acc-b hsec">
+  <p class="lede">After the title card, or as a tool of its own on the start screen, your final picture comes alive: the stars lift off the nebula and the camera flies in. It needs a starless picture and a stars picture; inside a project they come from your own layers.</p>
+  <div class="split">
+    <div class="prose">
+      <h3>Three steps</h3>
+      <ul>
+        <li><b>The move.</b> Start from a picture card (Drift in, Fly through, Go deeper or Calm and plain) and fine-tune. Six camera moves, five speed curves, and an end frame you draw with the mouse.</li>
+        <li><b>The look.</b> Real stars, cut out of your star layer one by one exactly as they are in your picture, each with its own distance, so the camera flies through them. Title, fades, glow and a soft backdrop.</li>
+        <li><b>Make it.</b> A summary of what you chose, then <b>Make 3D video</b>. <b>Update video</b> (Ctrl+U) draws it again over the same file with the settings as they are now.</li>
+      </ul>
+      <p>A preview plays within seconds, and <b>Hold to compare</b> shows the move without its effects.</p>
+    </div>
+    <figure class="shot"><img src="/assets/hiw/new-finale-move.jpg" alt="The 3D finale page: four move cards, your two pictures and a live preview of the nebula" width="1440" height="900" loading="lazy"><figcaption>Step 1, The move: pick a feel, then fine-tune it.</figcaption></figure>
+  </div>
+  <div class="grid3">
+    <div class="box"><h3>Go deeper</h3><p>The camera dives into the nebula: its brightest knots and wisps swell, drift outwards and fade past you. With <b>end on the picture</b> on, they fade back so the last frame is your picture again. A tick box, <b>Go deeper: switched on</b>, turns the effect off without losing your slider setting.</p></div>
+    <div class="box"><h3>Only what you photographed</h3><p>Nothing is made up around your picture, and the camera never leaves its edges. Turn the picture 90 degrees to fill a tall 9:16 video with its own pixels. <b>Fill the space around the picture</b> is there if you want it.</p></div>
+    <div class="box"><h3>Effects, one at a time</h3><p>Star twinkle, star trails, motion blur, nebula glow and dark corners start off. Switch one on and the busiest moment of the move plays on repeat so you can judge it.</p></div>
+  </div>
+  <div class="split">
+    <div class="prose">
+      <h3>Your finale is a project</h3>
+      <p>The finale page has the same project menu as Make video (New, Open, Save, Save as, with Ctrl+N, Ctrl+O and Ctrl+S). A project is made as soon as both pictures are picked and saves as you work, so you can close the app and come back to the same finale.</p>
+      <p>Speed: several frames are drawn at once, and <b>Settings &gt; Speed</b> can use your graphics card's own H.264 encoder (NVIDIA, Intel, AMD or VideoToolbox), tested with a short clip first.</p>
+    </div>
+    <figure class="shot"><img src="/assets/hiw/new-finale-make.jpg" alt="The 3D finale, step 3: a summary of the move, the look, the title and the shape, with the Make 3D video button" width="1440" height="900" loading="lazy"><figcaption>Step 3, Make it: everything you chose, one click from changing.</figcaption></figure>
+  </div>
+  <p class="acc-end"><button type="button" class="acc-close">Close The 3D finale</button></p>
+  </div>
+</details>
+<details class="acc" id="more">
+  <summary><span class="acc-n">13</span><span class="acc-h"><h2>More than a DWARF or Seestar</h2><span class="acc-s">Planets, the Moon, comets, camera RAW and your own language.</span></span><span class="acc-i" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+  <div class="acc-b hsec">
+  <div class="grid2">
+    <div class="box"><h3>Planet, Moon or Sun video</h3><p>Record one SER (FireCapture, SharpCap) or AVI, MP4 or MOV capture and drop it on the window. The video shows lucky imaging: the raw frames wobbling through the air, every frame sorted by sharpness, the sharpest few percent stacking up, then wavelet sharpening bringing out the detail. It can end on your own finished image, and the stack is saved as a 16-bit TIFF next to it.</p></div>
+    <div class="box"><h3>Comet mode</h3><p>Stack on the comet instead of the stars, so the comet builds up sharp while the stars trail. Mark it on the first and last sub, or press <b>Find it for me</b>.</p></div>
+    <div class="box"><h3>Camera RAW and XISF</h3><p>CR2, CR3, NEF, ARW, RAF, ORF, RW2, PEF and DNG from DSLRs and mirrorless cameras, and XISF from PixInsight and NINA, work as subs, darks, stacks and finals. Very big subs are binned 2 x 2 to keep Analyse quick. (Not in the Intel Mac download.)</p></div>
+    <div class="box"><h3>Works offline</h3><p>A Tycho-2 star pack comes with the app, so the plate solve, sky labels and the atlas intro work without internet. Pictures with no pointing in their files are solved blind from their star patterns, and the target is guessed from file, folder and OBJECT names.</p></div>
+    <div class="box"><h3>Your language</h3><p>The first start asks for your language, and <b>Settings &gt; About &gt; Language</b> changes it any time. English plus eleven more: French, German, Italian, Portuguese (Brazil), Spanish, Japanese, Chinese (Simplified), Korean, Russian, Polish and Dutch. They are AI-translated and no native speaker has checked them yet, so tell us about wrong words with <b>Feedback</b>. Messages written while the app works and the words drawn into videos stay English for now.</p></div>
+    <div class="box"><h3>Look after your disk</h3><p><b>Settings &gt; Storage</b> shows how much room projects, video caches and sky tiles take, with one-click clean-up. Your subs, stacks, edits and videos are never touched.</p></div>
+  </div>
+  <p class="acc-end"><button type="button" class="acc-close">Close More than a DWARF or Seestar</button></p>
+  </div>
+</details>
 </div>
 
 <div class="grp">
   <p class="grp-h">Reference</p>
 <details class="acc" id="projects">
-  <summary><span class="acc-n">12</span><span class="acc-h"><h2>Projects, settings and privacy</h2><span class="acc-s">What is saved, what you set once, how updates work, and what stays on your PC.</span></span><span class="acc-i" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+  <summary><span class="acc-n">14</span><span class="acc-h"><h2>Projects, settings and privacy</h2><span class="acc-s">What is saved, what you set once, how updates work, and what stays on your PC.</span></span><span class="acc-i" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
   <div class="acc-b hsec">
   <div class="grid2">
     <div class="box"><h3>Projects</h3><p>Every target is a project, saved by itself after Analyse and after every video: the analysed stack, all your settings and the copy Update last video works on. <b>Open…</b> lists them with a picture, subs, hours and date, and reopens one in about a second. <b>Save as…</b> keeps a second version, say to try another look. Each takes about 115 MB, plus the last render. Make video reads the raw subs again, so leave them where they were; the replay and Update last video work without them.</p></div>
@@ -571,7 +643,7 @@
   </div>
 </details>
 <details class="acc" id="features">
-  <summary><span class="acc-n">13</span><span class="acc-h"><h2>Every feature</h2><span class="acc-s">The full list, by area.</span></span><span class="acc-i" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+  <summary><span class="acc-n">15</span><span class="acc-h"><h2>Every feature</h2><span class="acc-s">The full list, by area.</span></span><span class="acc-i" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
   <div class="acc-b hsec">
   <div class="featcols">
     <section><h3>Inputs and stacking</h3><ul>
@@ -585,6 +657,22 @@
       <li>Turn the whole video for phones</li>
       <li>Outlier rejection in the final pass</li>
     </ul></section>
+    <section><h3>3D finale</h3><ul>
+      <li>Layered finale from a starless and a stars picture</li>
+      <li>Six camera moves, five speed curves, a drawn end frame</li>
+      <li>Real stars cut out of your picture, each with its own depth</li>
+      <li>Go deeper, fly through, rotate the picture</li>
+      <li>Twinkle, trails, motion blur, glow, dark corners</li>
+      <li>Saved as a project, redrawn with Update video</li>
+    </ul></section>
+    <section><h3>Quality and inputs</h3><ul>
+      <li>Sub quality page: star size, roundness, stars, sky, trails</li>
+      <li>Move flagged subs to a folder, with undo</li>
+      <li>Satellite trails found and flashed in the video</li>
+      <li>Camera RAW and XISF subs</li>
+      <li>Comet mode, planet, Moon and Sun videos</li>
+      <li>Blind plate solve and an offline star pack</li>
+    </ul></section>
     <section><h3>Video</h3><ul>
       <li>Story and panel styles</li>
       <li>Tiles or frame stacking scene</li>
@@ -593,6 +681,9 @@
       <li>Final touches and title card</li>
       <li>9:16, 16:9, 4:5, 1:1 or source, up to 2160</li>
       <li>Atlas intro, sky labels and star card</li>
+      <li>Order of the video's parts, with arrows</li>
+      <li>Made for Reels, TikTok, Shorts, YouTube and more</li>
+      <li>Quick preview, render queue and saved styles</li>
       <li>Update last video in seconds</li>
       <li>Never overwrites without asking</li>
     </ul></section>
@@ -629,6 +720,10 @@
       <li>Drawn on your graphics card</li>
     </ul></section>
     <section><h3>The app</h3><ul>
+      <li>Basic and Advanced, in a guided or classic look</li>
+      <li>Customize pages and choose their columns</li>
+      <li>Twelve languages</li>
+      <li>Settings for storage, speed and shortcuts</li>
       <li>Basic and Advanced</li>
       <li>Start screen and recent projects</li>
       <li>Sample project to learn on</li>
@@ -643,7 +738,7 @@
   </div>
 </details>
 <details class="acc" id="faq">
-  <summary><span class="acc-n">14</span><span class="acc-h"><h2>Questions</h2><span class="acc-s">Files, internet, telescopes, mosaics, Siril and Mac.</span></span><span class="acc-i" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+  <summary><span class="acc-n">16</span><span class="acc-h"><h2>Questions</h2><span class="acc-s">Files, internet, telescopes, mosaics, Siril and Mac.</span></span><span class="acc-i" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
   <div class="acc-b hsec">
   <dl class="qa">
     <div><dt>Does it stack or edit my final picture?</dt><dd>No. It replays your work. Its own stack is only for the build-up, and the video ends on your own final image, untouched.</dd></div>
@@ -651,7 +746,9 @@
     <div><dt>Which telescopes does it work with?</dt><dd>Anything that saves FITS subs. DWARF and Seestar have their own star card layouts, and their files say where they pointed, which the plate solve uses. For other gear, type the target's name in Search near.</dd></div>
     <div><dt>Mosaics, mono and two filters?</dt><dd>Mosaic panels fill in by themselves; the tiles scene shows them best. Mono stacks and steps work, such as a Siril Ha stack. A target shot through two filters and combined in your edit uses Stack 2, so both sets of subs build up and count on the card.</dd></div>
     <div><dt>Does it change or move my files?</dt><dd>No. It reads your subs, stack and final image. It writes only its projects, your videos and saved pictures, and the kept AstroWizard steps, which are hard links that take no extra space.</dd></div>
-    <div><dt>Does it need the internet?</dt><dd>Only for the plate solve (once per target), the Atlas's sky photos (kept once downloaded), the sample project and the update check. Analysing and making videos work offline; the atlas intro then uses the drawn sky.</dd></div>
+    <div><dt>Does it need the internet?</dt><dd>Only for the Atlas's sky photos (kept once downloaded), the sample project and the update check. The plate solve works offline with the star pack that comes with the app, and names objects from its own list of 21,000 when the online catalogue can't be reached. Analysing and making videos work offline; the atlas intro then uses the drawn sky.</dd></div>
+    <div><dt>Does it work with a DSLR or a mirrorless camera?</dt><dd>Yes. Camera RAW files (CR2, CR3, NEF, ARW, RAF, ORF, RW2, PEF, DNG) and XISF work as subs, darks, stacks and finals, and a picture whose files don't say where you pointed is solved blind from its stars.</dd></div>
+    <div><dt>Is it in my language?</dt><dd>English, French, German, Italian, Portuguese (Brazil), Spanish, Japanese, Chinese (Simplified), Korean, Russian, Polish and Dutch. Pick it at the first start, or in Settings &gt; About &gt; Language. The translations are AI-made and unchecked, so please report wrong words with Feedback.</dd></div>
     <div><dt>Windows or Mac?</dt><dd>Both: Windows 10 or 11, and macOS 14 or newer on Apple Silicon or Intel. Update now is Windows only; on a Mac, the update bar opens the download page. <a href="/download/">Downloads</a>.</dd></div>
   </dl>
   <p class="acc-end"><button type="button" class="acc-close">Close Questions</button></p>
@@ -666,7 +763,7 @@
 <section class="nwband nw-how" id="nightwindow" aria-labelledby="nwh-title">
   <svg class="nw-limb" viewBox="0 0 1440 140" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="nwlimb" x1="0" x2="1"><stop offset="0" stop-color="#38bdf8" stop-opacity="0"/><stop offset=".5" stop-color="#38bdf8"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></linearGradient></defs><path d="M0 140 Q720 -10 1440 140 Z" fill="#05070d"/><path d="M0 140 Q720 -10 1440 140" fill="none" stroke="url(#nwlimb)" stroke-width="2"/></svg>
   <div class="wrap nw-inner">
-    <p class="nw-tag" style="margin:0">15 · ALSO</p>
+    <p class="nw-tag" style="margin:0">17 · ALSO</p>
     <h2 id="nwh-title" class="nw-word">HOW NIGHT<span>WINDOW</span> WORKS</h2>
     <p class="nw-lede">Pick any place and NightWindow fetches the forecast for that spot, then works out darkness, the Moon and the planets on your own computer. It refreshes every 15 minutes while it's open.</p>
     <div class="nw-dl">
@@ -699,6 +796,7 @@
         <a href="https://github.com/Cosmic-Nightscapes">GitHub</a>
         <a href="/">Home</a>
         <a href="/download/">Downloads</a>
+        <a href="/updates/">Update history</a>
       </div>
     </div>
     <p class="credits">The Atlas and atlas intro use the <a href="https://codeberg.org/astronexus/hyg">HYG database</a> (CC BY-SA 4.0), <a href="https://github.com/mattiaverga/OpenNGC">OpenNGC</a> (CC BY-SA 4.0), <a href="https://github.com/ofrohn/d3-celestial">d3-celestial</a> (BSD 3-Clause), and DSS2 and Mellinger sky surveys through CDS HiPS. Plate solving uses Tycho-2 and catalogues from CDS VizieR. NightWindow uses Environment and Climate Change Canada, Open-Meteo, 7Timer! and NOAA SWPC data. Visits and download clicks are counted with <a href="https://www.goatcounter.com/">GoatCounter</a>, with no cookies and nothing that identifies you.<br><br>&copy; <span id="yr">2026</span> Cosmic Nightscapes</p>
