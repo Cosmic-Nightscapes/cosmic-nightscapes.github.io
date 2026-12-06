@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=5">
+<link rel="stylesheet" href="/assets/site.css?v=6">
 <script src="/assets/menu.js" defer></script>
 <script data-goatcounter="https://cosmicnightscapes.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script>/* old links to the download section now go to the Downloads page */ if (/^#(download|first-start|news)$/.test(location.hash)) location.replace('/download/' + (location.hash === '#download' ? '' : location.hash));</script>
@@ -55,6 +55,7 @@
     <div class="hero-copy">
       <h1>Stack Timelapse</h1>
       <p class="lede">Turn your raw subs into a video of your stack building up. Your edit steps play back one by one, and it ends on your final image, with sky labels and a star card if you want them.</p>
+      <a class="new-pill" href="#finale"><b>New in 1.24</b> The 3D finale: your picture flies in 3D <span aria-hidden="true">&darr;</span></a>
       <p class="by">Free for Windows and Mac, from the <a href="/download/">Downloads page</a>. Made by <a href="https://www.instagram.com/cosmic.nightscapes/">@Cosmic.Nightscapes</a>, and I'd love to see what you make with it, so tag me.</p>
     </div>
     <figure class="film" style="margin-inline:0">
@@ -82,11 +83,38 @@
   </div>
 </section>
 
+<section class="band finale-band" id="finale">
+  <div class="wrap">
+    <div class="fin-grid">
+      <figure class="fin-film">
+        <video id="fin-demo" src="assets/finale-3d.mp4" poster="assets/finale-3d-poster.jpg" muted loop playsinline preload="metadata" aria-label="3D finale: the camera flies from the Flaming Star and Tadpoles into the Tadpole Nebula, with stars streaking past"></video>
+        <figcaption>The 3D finale, made from one finished picture.</figcaption>
+      </figure>
+      <div class="fin-copy">
+        <p class="eyebrow">New in 1.24 · the biggest update yet</p>
+        <h2>The 3D finale</h2>
+        <p class="lede">Your finished picture comes alive. After the title card, the stars lift off the nebula and the camera flies in, so the video ends on the picture you worked hardest on, moving.</p>
+        <ul class="ticks">
+          <li><b>Real stars.</b> Each star is cut out of your own picture and given its own distance, so the camera flies <i>through</i> them.</li>
+          <li><b>Go deeper.</b> Dive into the nebula itself: its brightest knots and wisps swell and drift past you.</li>
+          <li><b>Six camera moves,</b> an end frame you draw, and effects you switch on one at a time: twinkle, star trails, motion blur, glow.</li>
+          <li><b>See it first.</b> A preview plays within seconds, and your finale is saved as a project you can reopen.</li>
+          <li><b>Only what you photographed.</b> Nothing is made up around your picture.</li>
+        </ul>
+        <div class="fin-links">
+          <a class="btn btn-main" href="/how-it-works/#finale">How the 3D finale works</a>
+          <a class="btn btn-ghost" href="/download/">Download</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="band" id="new" style="padding-top:0">
   <div class="wrap">
     <div class="head-row">
       <h2>New in 1.24</h2>
-      <p class="lede">A friendlier look, a 3D finale, a page that spots your worst subs, and more kinds of picture. <a href="/updates/">Every version, in full</a>.</p>
+      <p class="lede">Besides the 3D finale: a friendlier look, a page that spots your worst subs, and more kinds of picture. <a href="/updates/">Every version, in full</a>.</p>
     </div>
     <div class="feat">
       <article class="card panel wide">
@@ -100,18 +128,6 @@
           </ul>
         </div>
         <img src="assets/hiw/new-inputs.jpg" alt="Stack Timelapse Inputs page: four picture cards for what the video includes, and each file found with a tick" loading="lazy" width="1440" height="900">
-      </article>
-      <article class="card panel wide">
-        <div style="display:grid;gap:14px">
-          <h3>3D finale</h3>
-          <p>Your final picture floats in 3D. The stars are cut out of your picture one by one, each with its own distance, and the camera flies in: drift, fly through the stars, or go deeper into the nebula itself. Only what you photographed, never anything made up.</p>
-          <ul class="ticks">
-            <li><b>Six camera moves</b> and an end frame you draw</li>
-            <li><b>Preview in seconds,</b> then one click to make it</li>
-            <li><b>Saved as a project,</b> so you can come back to it</li>
-          </ul>
-        </div>
-        <img src="assets/hiw/new-finale-move.jpg" alt="The 3D finale page with four move cards and a live preview of a red nebula" loading="lazy" width="1440" height="900">
       </article>
       <article class="card panel wide">
         <div style="display:grid;gap:14px">
@@ -254,6 +270,13 @@
   } else if (!still) { v.play().catch(() => {}); }
   label();
 }
+</script>
+<script>
+(() => {
+  const v = document.getElementById('fin-demo');
+  if (!v || !('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? v.play().catch(() => {}) : v.pause()), { threshold: .4 }).observe(v);
+})();
 </script>
 </body>
 </html>
