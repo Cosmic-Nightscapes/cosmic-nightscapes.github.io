@@ -22,7 +22,23 @@
     document.cookie = `googtrans=;${past};domain=${d}`;
     if (v) { document.cookie = `googtrans=/en/${v};path=/`; document.cookie = `googtrans=/en/${v};path=/;domain=${d}`; }
   };
+  // Keep the product and brand names in English when the page is translated.
+  const keepNames = () => {
+    const re = /(Cosmic Nightscapes|Stack Timelapse|NightWindow)/g;
+    const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+    const hits = [];
+    for (let n; (n = w.nextNode());) if (re.test(n.nodeValue) && !n.parentNode.closest('script,style,.notranslate')) hits.push(n);
+    hits.forEach(n => {
+      const f = document.createDocumentFragment();
+      n.nodeValue.split(re).forEach((p, i) => {
+        if (i % 2) { const e = document.createElement('span'); e.className = 'notranslate'; e.translate = false; e.textContent = p; f.appendChild(e); }
+        else if (p) f.appendChild(document.createTextNode(p));
+      });
+      n.parentNode.replaceChild(f, n);
+    });
+  };
   const load = () => {
+    keepNames();
     window.gtInit = () => new google.translate.TranslateElement({ pageLanguage: 'en', autoDisplay: false }, 'google_translate_element');
     const s = document.createElement('script');
     s.src = 'https://translate.google.com/translate_a/element.js?cb=gtInit';
