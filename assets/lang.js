@@ -27,7 +27,7 @@
     const re = /(Cosmic Nightscapes|Stack Timelapse|NightWindow)/g;
     const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
     const hits = [];
-    for (let n; (n = w.nextNode());) if (re.test(n.nodeValue) && !n.parentNode.closest('script,style,.notranslate')) hits.push(n);
+    for (let n; (n = w.nextNode());) if (n.nodeValue.search(re) >= 0 && !n.parentNode.closest('script,style,.notranslate')) hits.push(n);
     hits.forEach(n => {
       const f = document.createDocumentFragment();
       n.nodeValue.split(re).forEach((p, i) => {
