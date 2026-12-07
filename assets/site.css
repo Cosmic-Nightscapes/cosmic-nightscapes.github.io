@@ -470,3 +470,21 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .rn-lead{margin:0 0 4px;padding:14px 18px;border-radius:14px;border:1px solid rgba(255,122,89,.4);background:rgba(255,122,89,.07);font-size:16px}
 .rn-lead b{color:var(--ink)}
 .rn-lead a{color:var(--ink);text-underline-offset:3px}
+
+/* Language picker (globe) */
+nav{position:relative}
+.lang-btn{background:none;border:0;padding:4px;margin:0;color:var(--muted);cursor:pointer;display:inline-flex;align-items:center;border-radius:8px;font:inherit}
+.lang-btn:hover,.lang-btn.on{color:var(--ink)}
+.lang-btn.on{color:var(--coral)}
+.lang-pop{position:absolute;right:0;top:calc(100% + 10px);z-index:60;width:230px;max-height:min(70vh,420px);overflow-y:auto;background:#12162b;border:1px solid rgba(160,170,220,.28);border-radius:12px;padding:6px;box-shadow:0 14px 40px rgba(0,0,0,.5)}
+.lang-pop[hidden]{display:none}
+.lang-pop button{display:block;width:100%;text-align:left;background:none;border:0;color:var(--ink);font:inherit;font-size:15px;padding:9px 12px;border-radius:8px;cursor:pointer}
+.lang-pop button:hover,.lang-pop button:focus-visible{background:rgba(160,170,220,.14);outline:0}
+.lang-pop button[aria-current]{color:var(--coral)}
+@media(max-width:600px){.lang-pop{position:fixed;left:12px;right:12px;width:auto;top:60px;max-height:60vh}}
+/* Hide Google Translate's own bar and badges */
+.skiptranslate iframe,.goog-te-banner-frame,#goog-gt-tt,.goog-te-balloon-frame,.VIpgJd-ZVi9od-aZ2wEe-wOHMyf,.VIpgJd-ZVi9od-ORHb-OEVmcd{display:none!important}
+body{top:0!important;position:static!important}
+#google_translate_element{display:none}
+font{background:none!important;box-shadow:none!important}
+@media(max-width:600px){nav a.ig{display:none}}

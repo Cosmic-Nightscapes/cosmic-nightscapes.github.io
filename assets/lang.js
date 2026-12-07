@@ -1,0 +1,43 @@
+// Language picker: the globe in the header. Translation is done by Google Translate, loaded only once a language is chosen
+// (or was chosen on an earlier visit), so the pages stay light for everyone else. Google's own bar is hidden in site.css.
+(() => {
+  const L = [['en','English (original)'],['de','Deutsch'],['fr','Français'],['es','Español'],['pt','Português'],['it','Italiano'],['nl','Nederlands'],['pl','Polski'],['sv','Svenska'],['da','Dansk'],['fi','Suomi'],['cs','Čeština'],['tr','Türkçe'],['ru','Русский'],['uk','Українська'],['ar','العربية'],['he','עברית'],['hi','हिन्दी'],['id','Bahasa Indonesia'],['vi','Tiếng Việt'],['th','ไทย'],['zh-CN','简体中文'],['zh-TW','繁體中文'],['ja','日本語'],['ko','한국어']];
+  const btn = document.querySelector('.lang-btn');
+  if (!btn) return;
+  const cur = (document.cookie.match(/(?:^|; )googtrans=\/[^/]*\/([^;]+)/) || [])[1] || 'en';
+  const pop = document.createElement('div');
+  pop.className = 'lang-pop notranslate';
+  pop.translate = false;
+  pop.hidden = true;
+  pop.setAttribute('role', 'menu');
+  pop.innerHTML = L.map(([c, n]) => `<button type="button" role="menuitem" lang="${c}" data-l="${c}"${c === cur ? ' aria-current="true"' : ''}>${n}</button>`).join('');
+  btn.parentNode.insertBefore(pop, btn.nextSibling);
+  const host = document.createElement('div');
+  host.id = 'google_translate_element';
+  host.className = 'notranslate';
+  document.body.appendChild(host);
+  const setCookie = v => {
+    const d = location.hostname, past = 'expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/';
+    document.cookie = `googtrans=;${past}`;
+    document.cookie = `googtrans=;${past};domain=${d}`;
+    if (v) { document.cookie = `googtrans=/en/${v};path=/`; document.cookie = `googtrans=/en/${v};path=/;domain=${d}`; }
+  };
+  const load = () => {
+    window.gtInit = () => new google.translate.TranslateElement({ pageLanguage: 'en', autoDisplay: false }, 'google_translate_element');
+    const s = document.createElement('script');
+    s.src = 'https://translate.google.com/translate_a/element.js?cb=gtInit';
+    s.async = true;
+    document.head.appendChild(s);
+  };
+  if (cur !== 'en') { btn.classList.add('on'); load(); }
+  const close = () => { pop.hidden = true; btn.setAttribute('aria-expanded', 'false'); };
+  btn.addEventListener('click', e => { e.stopPropagation(); pop.hidden = !pop.hidden; btn.setAttribute('aria-expanded', String(!pop.hidden)); });
+  pop.addEventListener('click', e => {
+    const b = e.target.closest('button[data-l]');
+    if (!b) return;
+    setCookie(b.dataset.l === 'en' ? '' : b.dataset.l);
+    location.reload();
+  });
+  document.addEventListener('click', e => { if (!e.target.closest('.lang-pop')) close(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !pop.hidden) { close(); btn.focus(); } });
+})();
